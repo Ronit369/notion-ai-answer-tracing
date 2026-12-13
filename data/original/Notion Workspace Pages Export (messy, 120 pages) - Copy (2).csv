@@ -1,0 +1,546 @@
+page_id,page_title,workspace,parent_page_id,page_url,page_body_markdown,last_edited_at,page_type,word_count,export_warning
+PG-001,Refunds,Help Center,,https://www.notion.so/Refunds-1a7c4e9b2d3f40a8b6e15c0d9f2a7b31,"## Can I get a refund?
+Annual plans can be refunded within 30 days of purchase. Monthly plans cannot be refunded once the billing date has passed.
+## Who to contact
+Ask the workspace owner to email billing support.",2026-09-22T10:14:05Z,faq,96,none
+PG-002,Refund policy for annual plans,Billing & Plans,,https://www.notion.so/Refund-policy-for-annual-plans-8e2d0f51c4b74a93a7d6e1f20b5c8d47,"## Eligibility
+Annual Plus and Business plans can be refunded within 30 days of purchase.
+## Monthly plans
+Monthly plans are not refunded once the billing date has passed.",2026-10-03T09:41:27Z,policy,188,none
+PG-003,Upgrading or downgrading a paid plan,Billing & Plans,PG-002,https://www.notion.so/Upgrading-or-downgrading-a-paid-plan-c5f3a8e0d19b4e62b08f7a3d4e6c1f95,"## Upgrades
+Upgrades apply immediately.
+## Downgrades
+| Change | When |
+|---|---|---|
+| Upgrade | Immediately |
+| Downgrade | Next renewal date |
+Downgrades take effect at the next renewal date.",2026-10-07T16:20:53Z,faq,163,broken_table
+PG-004,Connecting Slack to a teamspace,Help Center,,https://www.notion.so/Connecting-Slack-to-a-teamspace-4b9e7d2a6c1f48e0a5d3b7f8e2c01a6d,"## Connect Slack
+Open workspace settings and choose Connections.
+Pick Slack, sign in, and authorise access.
+## Choose channels
+Then pick which teamspace channels to link.",2026-09-28T16:02:44Z,how-to,74,none
+PG-005,Inviting guests to a workspace,Team Policies,,https://www.notion.so/Inviting-guests-to-a-workspace-9a0c3e7f1d5b42c8be6f2a4d7c9e0b18,"## Guest access
+<div class='callout'>Owner approval is needed before inviting a guest.</div>
+Guests can only see <span>pages shared with them</span>.<br>
+## Limits
+Guests are limited to shared pages.",2026-10-11T11:37:09Z,policy,131,embedded_html
+PG-006,Weekly AI Platform sync - 2026-10-06,Team Policies,PG-017,https://www.notion.so/Weekly-AI-Platform-sync-2026-10-06-2f8d6b1e9a3c47d0b5e2c8f1a6d4e907,"## Agenda
+Vector store indexing; retrieval logging; owners for next sprint.
+## Action items
+Noor to confirm the index refresh schedule before the next sync.",2026-10-06T17:05:18Z,meeting-notes,46,none
+PG-007,Offboarding a departing employee,Team Policies,PG-005,https://www.notion.so/Offboarding-a-departing-employee-6d1b9f4a0e2c48b7a3f5d8c1e9b7025e,"## Steps
+Remove the seat from the workspace members list. Transfer page ownership to the team lead. Revoke any guest links that point to pages the employee created, and",2026-10-15T11:20:30Z,policy,201,truncated_body
+PG-008,Setting page permissions for teamspaces,Help Center,PG-004,https://www.notion.so/Setting-page-permissions-for-teamspaces-e7a2c5d09b1f46e3a8c4f0b2d6e9a13c,"## Permission levels
+## Permission levels
+Teamspace permission levels and how to change them.
+Open the teamspace settings and choose a level for each member.",2026-10-01T08:48:36Z,how-to,118,duplicate_heading
+PG-009,Billing FAQ - invoices and receipts,Billing & Plans,PG-002,https://www.notion.so/Billing-FAQ-invoices-and-receipts-03c8f6a2e5d14b9f9e7b1c4a0d6f2e88,"## Where invoices appear
+Invoices are under Billing, then Invoice history.
+## Getting a receipt
+Download the PDF from any paid invoice row.
+## VAT line items
+EU customers see VAT as a separate line.",2026-10-09T08:55:12Z,faq,97,none
+PG-010,Two-factor login and SSO,Team Policies,PG-005,https://www.notion.so/Two-factor-login-and-SSO-b71e4d9c2a0f43e5916d8b3f7c2a0e54,"## Two-factor login
+All members must turn on two-factor login. Workspace owners can check status in Members.
+## SSO setup
+SSO is available on Business plans only.",2026-11-02T13:07:49Z,policy,176,none
+PG-011,New hire onboarding rollout,Team Policies,PG-017,https://www.notion.so/New-hire-onboarding-rollout-5e0a2c8d7f3b4a16b9d1e4f6a8c3b201,"## Phases
+| Phase | Owner | Date |
+|---|---|
+| Pilot | Ops lead | 2026-09-21 |
+| Rollout | People team | 2026-10-05 | Notes |
+## Owners
+Each phase has one named owner.",2026-09-18T15:33:00Z,project,139,broken_table
+PG-012,Connecting Google Drive,Help Center,PG-004,https://www.notion.so/Connecting-Google-Drive-c9d4b1e6a7f248d3a0e5c2b9f1d8a376,"## Connect Google Drive
+<div>Open Settings, then Connections.</div>
+<span>Choose Google Drive and sign in.</span>
+## Confirm access
+Select the folders to share with <br>the teamspace.",2026-10-12T10:00:00Z,how-to,88,embedded_html
+PG-013,Cancelling a subscription,Billing & Plans,PG-002,https://www.notion.so/Cancelling-a-subscription-2a6f8c0e4d9b41d7b3e1a5c8f0d9e462,"## How to cancel at renewal
+Open Billing settings and choose Cancel plan before the renewal date.
+## What happens to access
+Access continues until the end of the paid period.",2026-10-20T17:45:21Z,faq,63,none
+PG-014,Security and data retention,Team Policies,,https://www.notion.so/Security-and-data-retention-8f3b1d7a5c2e4f09a6d0b4e9c1f7a2d3,"## Data retention
+## Data retention
+Workspace content is kept for 30 days after deletion.
+Workspace content is kept for 30 days after deletion.
+## Encryption
+Data is encrypted in transit and at rest.",2026-09-30T12:12:12Z,policy,214,duplicate_heading
+PG-015,Adding a payment method,Billing & Plans,PG-002,https://www.notion.so/Adding-a-payment-method-d4c7e2b9a1f0453e8b6d2f9a0c5e1b7d,"## Adding a card
+Open Billing settings and select Add payment method.
+## Invoice billing
+Business plans can pay by invoice from the same page.&nbsp;",2026-10-27T09:30:00Z,how-to,57,none
+PG-016,Team sync - 2026-09-16,Team Policies,PG-017,https://www.notion.so/Team-sync-2026-09-16-7b0e5a9d3c1f4e28a4f6b2d8e0c9a517,Pilot kickoff agreed for the new onboarding flow; owners follow up on the checklist before the next team sync on Friday.,2026-09-16T10:02:40Z,meeting-notes,7,none
+PG-017,AI Platform team hub,Team Policies,,https://www.notion.so/AI-Platform-team-hub-e1f9a6c3b0d8427c9b5a8e2d4f7c0b16,"# AI Platform team hub
+## Weekly syncs
+Weekly AI Platform sync notes are filed under this hub, newest first.
+## Planning
+Quarterly planning notes and the roadmap draft live in the Planning page.",2026-09-14T09:00:00Z,project,33,none
+PG-018,SSO and SCIM setup on Business plans,Billing & Plans,PG-002,https://www.notion.so/SSO-and-SCIM-setup-on-Business-plans-6a4d0c8e2f7b49a1b3e9d5c7f0a2e8b4,"# SSO and SCIM setup on Business plans
+## Which plans include SSO
+SSO and SCIM are available on Business plans only.
+## Enable SSO
+The workspace owner opens Settings, then Security, and connects the identity provider.",2026-10-16T14:55:04Z,policy,166,none
+PG-019,"Integrations overview: Slack, Jira and GitHub",Help Center,PG-004,https://www.notion.so/Integrations-overview-Slack-Jira-and-GitHub-0f5b9e3d7a2c46b8a1d4e6c9b3f7a052,"# Integrations overview: Slack, Jira and GitHub
+## Supported integrations
+| Integration | Plan needed |
+|---|---|---|
+| Slack | Free |  | Plus
+| Jira | Plus |
+| GitHub | Plus | Business
+Slack, Jira and GitHub can each be connected from Settings, under Connections.",2026-11-05T14:21:37Z,how-to,102,broken_table
+PG-020,Quick start inviting your first members,Help Center,,https://www.notion.so/Quick-start-inviting-your-first-members-c2e8a4f1d6b0479ea3c5f9d2b8e1a774,"# Quick start inviting your first members
+## Invite steps
+1. Open Settings and choose Members.
+2. Click Invite and enter each person's email.
+## Permissions
+Choose whether each new member is a guest, member or admin, and then",2026-10-04T12:26:19Z,how-to,124,truncated_body
+PG-021,Billing FAQ - failed payments,Billing & Plans,PG-002,https://www.notion.so/Billing-FAQ-failed-payments-98d3e6b0c4f15a27b8e0d3a6c9f1e5b2,"# Billing FAQ - failed payments
+## When does a retry happen?
+If a card payment fails, Notion retries it on a fixed schedule over the following days.
+## Who gets notified?
+Workspace owners receive an email each time a payment fails.",2026-10-22T08:14:58Z,faq,84,none
+PG-022,Data incident playbook,Team Policies,PG-010,https://www.notion.so/Data-incident-playbook-e6b2f0d8a9c34e17b5f1c7a3d0e8b961,"# Data incident playbook
+## Reporting a suspected leak
+Anyone who suspects personal data has left the workspace must tell the security team at once.
+## After the report
+The security team logs the incident and decides who to inform next.",2026-11-09T15:40:11Z,project,189,none
+PG-023,Duplicating pages and templates,Help Center,PG-004,https://www.notion.so/Duplicating-pages-and-templates-4c1e9a7f2b8d4063a5d9e0c7b2f8a3e1,"# Duplicating pages and templates
+## Duplicate a page
+Open the page menu and choose Duplicate. The copy is placed next to the original.
+
+
+To use a template, pick it from the Templates gallery
+and edit the copy.",2026-10-14T19:03:45Z,how-to,71,none
+PG-024,Monthly plan billing dates,Billing & Plans,PG-002,https://www.notion.so/Monthly-plan-billing-dates-1d8c6f3a0b9e4572a6e4d1c8f9b0a3d7,"# Monthly plan billing dates
+## When are monthly plans charged?
+Billing starts on the first of each month. Charges run on that date for the month ahead.
+## Refunds
+There are no refunds for monthly plans after the billing date.",2026-11-12T10:50:29Z,faq,58,none
+PG-025,Inviting guests to a teamspace,Help Center,PG-011,https://www.notion.so/Inviting-guests-to-a-teamspace-a1b2c3d4e5f607189a0b1c2d3e4f5a6b,"# Inviting guests to a teamspace
+## Steps
+1. Open the page you want to share and select Share.
+2. Type the guest's work email and choose Invite.
+## Choose page-level access
+Guests can view, comment on or edit a single page without joining the teamspace.",2026-09-18T09:14:55Z,how-to,96,none
+PG-026,Linking Slack notifications to a teamspace,Help Center,PG-019,https://www.notion.so/Linking-Slack-notifications-to-a-teamspace-7c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f,"# Linking Slack notifications to a teamspace
+## Before you start
+Only workspace owners can connect Slack.
+## Permissions
+| Role | Can connect | Can approve
+|---|---|---|---|
+| Owner | Yes | Yes |
+| Member | No | No | Yes",2026-10-02T16:40:12Z,how-to,118,broken_table
+PG-027,Who can see a private page,Help Center,,https://www.notion.so/Who-can-see-a-private-page-6d7e8f90a1b2c3d4e5f6a7b8c9d0e1f2,"# Who can see a private page
+## Who sees a private page?
+Only people you invite to the page can open it.
+## Can guests see it?
+Guests see only the pages they were shared on.
+## Can teamspace owners see it?
+Owners see a private page only after they are added as members.",2026-09-22T11:03:47Z,faq,58,none
+PG-028,Changing a member's role,Help Center,PG-026,https://www.notion.so/Changing-a-members-role-0f1e2d3c4b5a69788f9e0d1c2b3a4f5e,"# Changing a member's role
+## Steps
+1. Open Settings and choose Members.
+<div>Only workspace owners can change roles.</div>
+2. Pick the member and select a new role.",2026-10-14T08:21:30Z,how-to,74,embedded_html
+PG-029,Single sign-on setup with Okta,Help Center,,https://www.notion.so/Single-sign-on-setup-with-Okta-5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b,"# Single sign-on setup with Okta
+## Prerequisites
+You need an Okta admin account and the workspace owner role.
+## Steps
+1. Copy the SAML metadata URL from Notion settings.
+2. Add the app in Okta and paste the metadata.
+3. Run a test login before you enforce SSO.",2026-10-27T13:55:09Z,how-to,176,none
+PG-030,Recovering a deleted page from trash,Help Center,PG-011,https://www.notion.so/Recovering-a-deleted-page-from-trash-b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9,"# Recovering a deleted page from trash
+## Restore
+Open Trash in the sidebar and find the page.
+## Restore
+Open Trash in the sidebar and find the page.
+Select Restore to bring it back to its original location.",2026-09-30T10:12:44Z,how-to,62,duplicate_heading
+PG-031,Importing a workspace from Confluence,Help Center,PG-019,https://www.notion.so/Importing-a-workspace-from-Confluence-1a2b3c4d5e6f708192a3b4c5d6e7f8a9,"# Importing a workspace from Confluence
+## Before you import
+Export your Confluence space as HTML and zip the files.
+## Attachments
+Attachments under 5 MB come across with the page, but larger files are skipped and listed in the import log so you can re-upload them manually after the",2026-11-04T17:30:02Z,how-to,143,truncated_body
+PG-032,Monthly plan billing dates and charges,Billing & Plans,,https://www.notion.so/Monthly-plan-billing-dates-and-charges-c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5,"# Monthly plan billing dates and charges
+## When you are charged
+Monthly plans are charged on the billing date each month, and the charge is taken from the card on file.
+## Refunds
+Charges on monthly plans are not refunded once the billing date has passed.",2026-09-16T09:48:21Z,policy,88,none
+PG-033,Upgrading from Plus to Business mid-cycle,Billing & Plans,PG-002,https://www.notion.so/Upgrading-from-Plus-to-Business-mid-cycle-2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b,"# Upgrading from Plus to Business mid-cycle
+## How the charge is calculated
+Upgrading mid-cycle charges the price difference for the rest of the current billing period, prorated by days left. The new seat count applies from the upgrade time.",2026-10-08T15:06:33Z,faq,104,none
+PG-034,Seat counts and invoice lines,Billing & Plans,PG-033,https://www.notion.so/Seat-counts-and-invoice-lines-8c9d0e1f2a3b4c5d6e7f8091a2b3c4d5,"# Seat counts and invoice lines
+## Invoice table
+| Seat | Plan | Amount |
+|---|---|
+| 12 | Business | $240 | Paid |
+| 3 | Plus | $36 |",2026-10-19T12:37:58Z,faq,71,broken_table
+PG-035,Payment methods and failed card retries,Billing & Plans,PG-033,https://www.notion.so/Payment-methods-and-failed-card-retries-e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1,"# Payment methods and failed card retries
+## Accepted methods
+Cards (Visa, Mastercard, Amex) and bank debit where supported. Annual Business plans can pay by wire.
+## Retry schedule
+After a failed card, the charge is retried on days 1, 3 and 7.",2026-10-29T10:20:15Z,policy,151,none
+PG-036,Tax IDs on invoices,Billing & Plans,PG-035,https://www.notion.so/Tax-IDs-on-invoices-3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f,"# Tax IDs on invoices
+## How to add a VAT ID<br>
+<span>Open Settings</span>, choose Billing, then add your VAT or tax ID.<br>
+The ID prints on every new invoice after you save it.",2026-09-24T14:44:09Z,faq,49,embedded_html
+PG-037,Cancelling a Business plan,Billing & Plans,PG-033,https://www.notion.so/Cancelling-a-Business-plan-9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d,"# Cancelling a Business plan
+## Notice period
+Cancelling takes effect at the end of the current billing period. Notion emails the workspace owner a confirmation, and the workspace stays fully active until the period ends, after which the",2026-11-05T09:02:41Z,policy,188,truncated_body
+PG-038,Education and nonprofit discounts,Billing & Plans,,https://www.notion.so/Education-and-nonprofit-discounts-f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9,"# Education and nonprofit discounts
+## Who qualifies
+Accredited schools and registered nonprofits can apply for a discount on Plus and Business. Verification takes about five working days.",2026-10-12T11:50:27Z,policy,97,none
+PG-039,Changing the billing contact,Billing & Plans,PG-002,https://www.notion.so/Changing-the-billing-contact-0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a,"# Changing the billing contact
+## Update the contact
+Go to Settings, then Billing, and edit the billing contact&nbsp;email. The change applies to the next invoice only.",2026-11-10T16:17:36Z,faq,44,none
+PG-040,Weekly AI Platform sync - 2026-10-13,Team Policies,,https://www.notion.so/Weekly-AI-Platform-sync-2026-10-13-6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e,"# Weekly AI Platform sync - 2026-10-13
+## Attendees
+Noor, Imani, Dev, Lars.
+## Agenda
+Trace coverage for Help Center, then action items.
+Action: Noor to export Billing pages by Friday. Action: Imani to review the refund page tags.",2026-10-13T18:05:10Z,meeting-notes,34,none
+PG-041,Quarterly guest access review,Team Policies,,https://www.notion.so/Quarterly-guest-access-review-2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c,"# Quarterly guest access review
+## Owners
+Each teamspace has a named owner who signs off the guest list every quarter.
+## Steps
+Export guests, remove expired contracts, send the list to the owner.",2026-10-06T10:31:52Z,policy,165,none
+PG-042,Offboarding a departing employee,Team Policies,PG-005,https://www.notion.so/Offboarding-a-departing-employee-8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a,"# Offboarding a departing employee
+## Remove access
+## Remove access
+Revoke workspace seats and guest links on the last working day, then move pages to the manager.",2026-09-21T13:27:19Z,policy,188,duplicate_heading
+PG-043,Data retention for workspace exports,Team Policies,,https://www.notion.so/Data-retention-for-workspace-exports-4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e,"# Data retention for workspace exports
+## Retention periods
+Exported pages are kept for 90 days, then deleted from the shared drive.
+## Who can request
+Only workspace owners may request an export, and each request is logged.",2026-10-30T09:40:03Z,policy,142,none
+PG-044,Project kickoff for onboarding redesign,Team Policies,,https://www.notion.so/Project-kickoff-for-onboarding-redesign-0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c,"# Project kickoff for onboarding redesign
+## Goals
+Cut time to first login for new hires from five days to one.
+## Owner and timeline
+Owner is Leila Raman. Kickoff 2026-09-21, review 2026-11-02.",2026-09-15T15:22:48Z,project,77,none
+PG-045,Password manager rules,Team Policies,PG-044,https://www.notion.so/Password-manager-rules-6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a,"# Password manager rules
+Only the approved password manager may store shared vault entries. Personal browser password sync is not allowed for work accounts.
+Store each shared login in a team vault with a named owner.",2026-10-16T11:08:34Z,policy,58,none
+PG-046,Security incident reporting,Team Policies,PG-010,https://www.notion.so/Security-incident-reporting-2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e,"# Security incident reporting
+| Severity | Response | Notify
+|---|---|---|
+| High | Contain within 1 hour | Security lead
+| Low | Log in tracker |",2026-11-02T14:14:27Z,policy,121,broken_table
+PG-047,Remote work equipment policy,Team Policies,PG-044,https://www.notion.so/Remote-work-equipment-policy-8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c,"# Remote work equipment policy
+## Allowance
+Remote staff receive a one-time equipment allowance of 800 USD for a desk, chair and monitor.<br>
+## Approval
+Get manager approval in writing before ordering, then keep receipts for the expense claim.",2026-10-22T10:45:19Z,policy,97,none
+PG-048,Meeting notes Q4 vendor review,Team Policies,,https://www.notion.so/Meeting-notes-Q4-vendor-review-4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a,"# Meeting notes Q4 vendor review
+Keep the current cloud storage vendor. Renew the survey tool for one year, owner Daniel Ortiz. Drop the legacy chat add-on.",2026-11-13T17:58:40Z,meeting-notes,26,none
+PG-049,Project notes Q4 onboarding pilot,Team Policies,PG-045,https://www.notion.so/Project-notes-Q4-onboarding-pilot-0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e,Kickoff held; onboarding feedback due Friday.,2026-11-16T08:33:05Z,meeting-notes,6,none
+PG-050,Admin role permissions for teamspaces,Team Policies,PG-038,https://www.notion.so/Admin-role-permissions-for-teamspaces-3c8e1f5a7d2b4e90a6c1f4b8d2e7a053,"# Admin role permissions for teamspaces
+## What admins can do
+Teamspace admins can invite and remove members and change page permissions.
+## What admins cannot do
+Teamspace admins cannot change workspace billing settings.",2026-09-22T10:14:37Z,policy,164,none
+PG-051,Connecting Slack to a teamspace,Help Center,PG-009,https://www.notion.so/Connecting-Slack-to-a-teamspace-b7d20a9e4f1c4c3b8e6d5a2f9c0b1e74,"# Connecting Slack to a teamspace
+## Before you start
+<div class=""callout"">You need to be a teamspace owner to connect Slack.</div>
+## Choose channels
+Pick the Slack channels that should post page updates.<br>
+Then confirm the choice.",2026-10-02T08:41:12Z,how-to,96,embedded_html
+PG-052,Weekly AI Platform sync - 2026-09-15,Team Policies,,https://www.notion.so/Weekly-AI-Platform-sync-2026-09-15-0e5f9a2c8b3d4a1f9e7c6b5a4d3c2f10,"Sync started 10:00 UTC. Attendees: Leila Raman, Tomasz Nowak, Dele Okonkwo-Hughes, Marguerite Fielding, Sami Haddad, Lena Brandt.",2026-09-15T16:02:50Z,meeting-notes,6,none
+PG-053,Billing cycle and invoice dates,Billing & Plans,,https://www.notion.so/Billing-cycle-and-invoice-dates-9a1b6c3d2e8f4a7b9c0d1e2f3a4b5c6d,"# Billing cycle and invoice dates
+## How often am I billed?
+Monthly plans bill on the same day each month. Annual plans bill once a year on the purchase date.
+## Where invoices go
+| Plan | Billing day | Invoice sent to |
+|---|---|
+| Monthly | Purchase day | Owner email |
+| Annual | Purchase day |  Owner email | Finance inbox |",2026-10-08T12:20:04Z,faq,188,broken_table
+PG-054,Two-factor sign-in requirements,Team Policies,PG-040,https://www.notion.so/Two-factor-sign-in-requirements-5d4c3b2a1f0e9d8c7b6a5f4e3d2c1b0a,"# Two-factor sign-in requirements
+## Who must enable it
+Workspace owners and admins must turn on two-step verification before they can change workspace settings.
+## Setup
+Use an authenticator app or a security key.",2026-10-14T09:28:51Z,policy,201,none
+PG-055,Inviting guests to a private page,Help Center,PG-011,https://www.notion.so/Inviting-guests-to-a-private-page-e2a7f1c0d9b84e6a8f3c2d1b0e9a7f65,"# Inviting guests to a private page
+## Steps
+1. Open the page and click Share.
+2. Enter the guest's email address.
+3. Set the guest to Can edit and click Invite.
+## Note
+Edit access is granted separately on each page.",2026-09-28T15:07:19Z,how-to,74,none
+PG-056,Plan limits for guest seats,Billing & Plans,PG-044,https://www.notion.so/Plan-limits-for-guest-seats-71c9e4b2a0d54f8e9b7a6c5d4e3f2a18,"# Plan limits for guest seats
+## Guest seats by plan
+## Guest seats by plan
+Free plans include up to 10 guest seats. Plus plans include up to 100 guest seats. Business plans include unlimited guest seats.",2026-10-19T11:45:33Z,faq,58,duplicate_heading
+PG-057,Offboarding a departing employee,Team Policies,PG-040,https://www.notion.so/Offboarding-a-departing-employee-c4f8a2e6b1d07c9f5e3a2b8d6c4f0e27,"# Offboarding a departing employee
+## Remove access on the last day
+Remove the employee from every teamspace and revoke their guest invitations on the final working day. Check that no shared pages depend on their",2026-10-27T17:33:02Z,policy,142,truncated_body
+PG-058,Weekly AI Platform sync - 2026-10-13,Team Policies,,https://www.notion.so/Weekly-AI-Platform-sync-2026-10-13-2b9d6f0a3c7e4b1d8f5a9c2e6b0d3f74,"# Weekly AI Platform sync - 2026-10-13
+## Eval results
+Recall@5 on the refund set dropped after the chunker change. Agreed to re-run with 300-word sections.
+## Next steps
+- Ravi to check the Billing & Plans chunks before Friday",2026-10-13T16:01:44Z,meeting-notes,38,none
+PG-059,SAML single sign-on setup,Help Center,PG-012,https://www.notion.so/SAML-single-sign-on-setup-f0e3d7c1a5b94e2c8d6f1a0b9c7e5d32,"# SAML single sign-on setup
+## Before you start
+| Field | Value |
+|---|---|---|
+| Entity ID | Copy from IdP |
+| ACS URL | Copy from workspace settings
+## Steps
+Open Settings, choose Security, then add a SAML provider and paste the metadata XML.",2026-10-05T13:19:26Z,how-to,176,broken_table
+PG-060,Payment failure and retry schedule,Billing & Plans,PG-054,https://www.notion.so/Payment-failure-and-retry-schedule-8a6c2e9f4b1d43a7c5e0f8d2b9a6c413,"# Payment failure and retry schedule
+## Retry days
+A declined card is retried on day 1, day 3 and day 7.&nbsp;After the last retry, access pauses.
+## Who to contact
+Reply to the billing email on your invoice and the team will check the card status.",2026-10-11T10:52:08Z,faq,121,none
+PG-061,Data retention in deleted pages,Team Policies,PG-040,https://www.notion.so/Data-retention-in-deleted-pages-4d1b7e3a9c6f42d8b0a5e7c3f9d1b286,"# Data retention in deleted pages
+## Trash period
+Deleted pages stay in trash for 30 days, then are removed permanently.
+## Restoring
+Only workspace owners can restore a page from trash before the 30 days end.",2026-10-30T14:40:57Z,policy,133,none
+PG-062,Importing from Confluence,Help Center,,https://www.notion.so/Importing-from-Confluence-6e0f9c2b8a5d41e7b3c9d6f0a2e8b571,"# Importing from Confluence
+<div>Admins only</div>
+## Export from Confluence
+<span>Export each space as HTML or XML.</span>
+## Import<br>
+Upload the export file in the teamspace import menu and check the page count afterwards.",2026-09-18T09:05:41Z,how-to,88,embedded_html
+PG-063,Adding seats mid-cycle,Billing & Plans,,https://www.notion.so/Adding-seats-mid-cycle-a9c5e1d7f3b04a6e8d2c9b5f1a7e0d48,"# Adding seats mid-cycle
+## Charge
+Adding seats mid cycle triggers an immediate charge for the remaining days, and a new invoice is issued.
+## Timing
+Seats removed mid cycle take effect at the next billing date.",2026-10-22T12:16:30Z,policy,169,none
+PG-064,Security review checklist for new vendors,Team Policies,PG-040,https://www.notion.so/Security-review-checklist-for-new-vendors-1f7b4d9e2c6a48f0b5e3d8a1c6f9e204,"# Security review checklist for new vendors
+## Data handling
+Confirm where customer data is stored, who can access it, and whether it is used for model training.
+## Approval
+The security lead signs off before any contract is sent to the vendor.",2026-11-03T16:22:14Z,project,212,none
+PG-065,Onboarding checklist for new hires,Team Policies,,https://www.notion.so/Onboarding-checklist-for-new-hires-d3a8c6f1e0b94d2a7c5f8e1b4d0a9c63,"# Onboarding checklist for new hires
+## Week one
+## Week one
+Join the workspace, accept the team invite and set up your profile.
+Join the workspace, accept the team invite and set up your profile.
+Ask your manager which teamspaces you need.",2026-09-29T11:38:09Z,project,147,duplicate_heading
+PG-066,Connecting Google Drive embeds,Help Center,PG-009,https://www.notion.so/Connecting-Google-Drive-embeds-7c2e9b5a1f8d46e3a0c7b4f9d2e5a816,"# Connecting Google Drive embeds
+## Steps
+Open the Drive file, click Share, copy the link, then paste it on a Notion page and choose Embed.",2026-10-07T15:50:23Z,how-to,63,none
+PG-067,Annual plan upgrade options,Billing & Plans,,https://www.notion.so/Annual-plan-upgrade-options-e8b1f4c9d2a64e7b9f0c3a6d8e1b5f29,"# Annual plan upgrade options
+## What changes
+Switching from monthly to annual is done from the billing page. The new annual invoice is issued on the day you switch, and the next monthly charge stops.",2026-10-16T08:27:45Z,faq,110,none
+PG-068,Remote work equipment stipend,Team Policies,PG-040,https://www.notion.so/Remote-work-equipment-stipend-0a6d3f8c5e1b47a9d2f6c0e8b3a5d917,"# Remote work equipment stipend
+## Amount and claims
+Eligible staff can claim up to 800 USD for home office equipment. Submit receipts through the expenses form within 60 days of purchase.",2026-10-24T13:04:36Z,policy,96,none
+PG-069,Turning on public page sharing,Help Center,PG-011,https://www.notion.so/Turning-on-public-page-sharing-c7f2a9e4b6d13c8f0e5a2d9b7c4f1e6a,"# Turning on public page sharing
+## Steps
+Open the page, select Share in the top bar, then switch on Share to web. Anyone with the link can view the page without signing in.",2026-09-24T10:31:18Z,how-to,52,none
+PG-070,Payment methods accepted,Billing & Plans,,https://www.notion.so/Payment-methods-accepted-5e9c1b7a3d0f48e2a6b9c4d8f1e7a350,"# Payment methods accepted
+## By plan tier
+Monthly plans accept cards. Annual Plus and Business plans also accept bank transfer and invoice payment, with invoices issued by the billing team.",2026-10-09T17:12:55Z,faq,79,none
+PG-071,Retrieval fix review - 2026-10-20,Team Policies,,https://www.notion.so/Retrieval-fix-review-2026-10-20-9b3f6d2e8a1c4f5b7d0e9c2a6f8b4d13,"# Retrieval fix review - 2026-10-20
+## Action items
+## Action items
+Noor F. to rerun the retrieval eval on the Help Center set. Ayo to check chunk boundaries on headings before Friday.",2026-10-20T16:45:08Z,meeting-notes,44,duplicate_heading
+PG-072,Workspace owner handover,Team Policies,PG-040,https://www.notion.so/Workspace-owner-handover-2d8e5a0c7f3b49d1e6a8c2f5b0d9e734,"# Workspace owner handover
+## When the owner leaves
+The departing owner must add another owner before their last day. Team Policies lists the approver who confirms the transfer in the workspace settings.",2026-11-06T09:19:02Z,policy,118,none
+PG-073,Notion AI settings for admins,Help Center,PG-009,https://www.notion.so/Notion-AI-settings-for-admins-b6a4c0f9e2d78e3b1c5a9f6d4e0b2c88,"# Notion AI settings for admins
+## Where to switch AI on
+Open Settings and go to Notion AI. Admins can turn AI features on for the whole workspace or limit them to selected teamspaces, and page access still",2026-11-10T14:57:40Z,how-to,157,truncated_body
+PG-074,Sign-in audit log export,Team Policies,PG-040,https://www.notion.so/Sign-in-audit-log-export-3e7b2d9f6c0a41e8d5b3f7a1c9e6d052,"# Sign-in audit log export
+## Steps
+1. Open Admin settings and go to Security & identity.
+2. Choose Audit log, set the date range, then click Export.
+3. Save the CSV and send it to the security owner.",2026-11-12T11:26:49Z,project,72,none
+PG-075,Connecting Okta SSO to a Business workspace,Team Policies,PG-041,https://www.notion.so/Connecting-Okta-SSO-to-a-Business-workspace-5a1d8e2f0c9b4e7a8d3f6b1c9e0a2d74,"## Setup steps
+1. Create a SAML app in Okta and copy the metadata URL.
+2. Paste it into Settings > Security > SAML SSO.
+## Login test checklist
+- Sign in with a test user in a private window.",2026-09-18T10:14:52Z,how-to,132,none
+PG-076,Workspace owner role and ownership transfer,Team Policies,PG-041,https://www.notion.so/Workspace-owner-role-and-ownership-transfer-b3e90c17a6d24f8e9b1c5a7d2e4f0c86,"## Owner permissions
+## Owner permissions
+Only the owner can change billing and delete the workspace.
+## Transfer steps
+New owner accepts the transfer, then the old owner is demoted.",2026-09-21T16:02:37Z,policy,184,duplicate_heading
+PG-077,Monthly plan cancellation and billing date,Billing & Plans,,https://www.notion.so/Monthly-plan-cancellation-and-billing-date-0f7c4a2e9d1b48e6a3c9f5d2b7e1a038,"## Billing date
+Monthly plans end on the billing date.<br>
+Cancelling mid-cycle keeps access until that date, and no partial refund is issued.",2026-09-24T08:47:19Z,policy,158,none
+PG-078,Guest access limits on Plus plans,Billing & Plans,PG-064,https://www.notion.so/Guest-access-limits-on-Plus-plans-e82d6b4f1a9c40e7b5d3a8f2c6e91b57,"### How many guests are included on Plus?
+Plus includes up to 100 guest seats per workspace.
+### Do guests count toward the member limit?
+No, guests are billed separately from full members.",2026-09-29T13:25:06Z,faq,96,none
+PG-079,Sharing a page with external guests,Help Center,PG-022,https://www.notion.so/Sharing-a-page-with-external-guests-4c9a1f7e2b6d43a8e0c5f9b3d7a2e614,"## Invite a guest
+1. Open the page and click Share.
+2. Pick an access level.
+| Access | Can edit | Can share |
+|---|---|---|
+| Can view | No | No |
+| Can edit | Yes | No
+| Full access | Yes | Yes | Yes |",2026-10-01T09:58:44Z,how-to,108,broken_table
+PG-080,Weekly AI Platform sync - 2026-09-22,Team Policies,PG-057,https://www.notion.so/Weekly-AI-Platform-sync-2026-09-22-9d3b7e0a5c8f42d1b6e4a9c7f2d05e83,Decision: weekly sync moves to Thursdays.,2026-09-22T17:40:11Z,meeting-notes,6,none
+PG-081,Data retention for deleted pages,Team Policies,,https://www.notion.so/Data-retention-for-deleted-pages-a6f2c8d4e1b94a7f3c0e6d9b2a8f5c10,"## Trash retention
+Deleted pages stay in the Trash for 30 days on Plus and Business plans, and for 90 days on Enterprise, after which they are permanently removed. Restoring a page from Trash brings back its sub-pages and comments but not the",2026-10-05T11:20:53Z,policy,205,truncated_body
+PG-082,Connecting Google Drive to a teamspace,Help Center,PG-015,https://www.notion.so/Connecting-Google-Drive-to-a-teamspace-17e5b9c3d6a84f2e9b0c7a4d1e8f3b62,"## Connect Google Drive
+1. Open Settings and choose Connections.
+2. Select Google Drive and sign in.
+<span>Only teamspace admins can connect Drive.</span>",2026-10-06T14:06:29Z,how-to,121,embedded_html
+PG-083,Adding members during onboarding,Help Center,PG-015,https://www.notion.so/Adding-members-during-onboarding-d0a4e8b2f7c64d9a1e3b5c8f0d2a7e49,"## Can I invite people during onboarding?
+Yes. Invites entered on the welcome screen are sent as soon as you finish setup.
+## Who can send invites?
+Owners and members with invite rights can add people from Settings.",2026-10-08T10:33:02Z,faq,74,none
+PG-084,SSO enforcement and login exceptions,Team Policies,PG-041,https://www.notion.so/SSO-enforcement-and-login-exceptions-6b8f3d1a9e2c47b5a0d6f4e8c1b3927a,"<details><summary>Exceptions</summary>Service accounts may use a password if the owner approves it in writing.</details>
+## Enforcing SSO
+Turn on enforcement after every member has signed in with SSO.",2026-10-09T15:51:18Z,policy,167,embedded_html
+PG-085,Seat removal and invoice credits,Billing & Plans,PG-048,https://www.notion.so/Seat-removal-and-invoice-credits-c5e1a7f9b3d24c6e8a0f2b4d9c7e1a35,"## Removing a seat
+Removing a seat on a Business plan lowers the next invoice from the following billing date.
+## Invoice credits
+Credits appear on the next invoice as a line item. They are not paid out to a card.",2026-10-12T09:12:36Z,policy,142,none
+PG-086,Security review checklist for new integrations,Team Policies,PG-066,https://www.notion.so/Security-review-checklist-for-new-integrations-2f9d6b0e4a7c41e8b3d5f9a2c6e0b178,"## Checklist before approval
+1. Confirm the app requests only the scopes it needs.&nbsp;
+2. Check the vendor's data processing terms.
+3. Record the approver in the security log.",2026-10-13T12:44:07Z,how-to,133,none
+PG-087,Slack integration permissions,Help Center,PG-022,https://www.notion.so/Slack-integration-permissions-3e6a9d2c8f1b47e0a5c3d7f9b1e4a628,"## Slack scopes
+| Scope | Purpose | Required
+|---|---|
+| channels:read | List public channels | yes
+| chat:write | Post messages |
+## Channel access
+Add the Slack app to each channel it should post in.",2026-10-15T10:02:19Z,how-to,112,broken_table
+PG-088,Billing contact and invoice email changes,Billing & Plans,PG-064,https://www.notion.so/Billing-contact-and-invoice-email-changes-b9d4f1e7a3c84b2d9e6f0a5c8b1d3e74,"## Change the billing email
+Go to Settings, open Billing and edit the invoice email field.
+## Owner account required
+Only the workspace owner account can change the billing contact.",2026-10-16T14:27:50Z,how-to,87,none
+PG-089,Page permissions inheritance,Help Center,PG-022,https://www.notion.so/Page-permissions-inheritance-71c8e5a2d9f34b6e8a1c7d4f0b2e9a5c,"## Breaking inheritance
+Open the share menu on the child page and choose Only people with access. Inheritance stops there, and new parent members will not see the child unless",2026-10-19T09:41:03Z,faq,144,truncated_body
+PG-090,Quarterly access review schedule,Team Policies,PG-066,https://www.notion.so/Quarterly-access-review-schedule-e0f3a8c6b2d94e7a9f1c5b3d8e6a0f2d,"## Review cadence
+Access reviews run every quarter.
+| Page | Owner | Last review
+|---|---|---|---|
+| Billing | Finance lead | 2026-09-30 |
+| Security | IT admin |",2026-10-20T11:55:34Z,policy,191,broken_table
+PG-091,Upgrading from Plus to Business mid-term,Billing & Plans,PG-048,https://www.notion.so/Upgrading-from-Plus-to-Business-mid-term-5d2b9e7f4a1c43d8b6e0f3a9c5d7b1e8,"# Upgrading from Plus to Business mid-term
+## Upgrade steps
+Open Settings, choose Plans, select Business, and confirm the seat count before you save.
+## When new seats are billed
+Seats added after the upgrade are billed from the day they are added.",2026-10-22T13:09:48Z,how-to,126,none
+PG-092,Connecting GitHub to a teamspace,Help Center,PG-015,https://www.notion.so/Connecting-GitHub-to-a-teamspace-c8a1f6d3e9b25e4a7c0d8f2b6e3a9d17,"# Connecting GitHub to a teamspace
+## Install the GitHub app
+Go to Settings, open Connections, and install the GitHub app for your organisation.
+## Choose repositories
+Select only the repositories the teamspace needs, then click Save to finish.",2026-10-23T15:36:21Z,how-to,117,none
+PG-093,Two-factor requirements for guests,Team Policies,PG-066,https://www.notion.so/Two-factor-requirements-for-guests-a1d9c5e3f7b84a2d6c0e9f1b4a8d3c76,"# Two-factor requirements for guests
+## Who must enable it
+Guests with access to any teamspace must turn on two-factor authentication.<br>
+## Exceptions<br>
+- Guests added through a single shared page<br>
+- Guests on a time-limited trial",2026-10-27T12:19:40Z,policy,128,embedded_html
+PG-094,What counts as a workspace member?,Help Center,PG-022,https://www.notion.so/What-counts-as-a-workspace-member-6e2b8f4a0d7c45e9a3b1f6d2c8e0a459,"# What counts as a workspace member?
+## Q: Who is a member?
+A member is anyone with a full seat on the workspace plan.
+## Q: How is a guest different?
+A guest can only see pages they were invited to and does not use a full seat.",2026-10-29T10:45:05Z,faq,69,none
+PG-095,Exporting pages and attachments,Help Center,PG-015,https://www.notion.so/Exporting-pages-and-attachments-d7c3a9e1b5f04c8d2a6e9b3f1c7d5a02,"# Exporting pages and attachments
+## Export steps
+## Export steps
+Open the page menu, choose Export, and pick Markdown, HTML or PDF.
+## Attachment limits
+Files larger than 5 GB are not included in a workspace export.",2026-11-02T14:03:26Z,how-to,102,duplicate_heading
+PG-096,Billing page owner handoff,Billing & Plans,PG-064,https://www.notion.so/Billing-page-owner-handoff-92f6b1d8e4c74a0b9d3f7e5c2a8b6d1f,"# Billing page owner handoff
+## Before you start
+Confirm the new admin already has an owner account on the workspace.
+## Handoff steps
+Open Members, select the new admin, choose Make owner, then remove the old owner.",2026-11-04T09:21:52Z,how-to,79,none
+PG-097,Connecting Slack to a teamspace,Help Center,PG-003,https://www.notion.so/Connecting-Slack-to-a-teamspace-7a1c3e5f9b2d4c6e8f0a1b2c3d4e5f60,"# Connecting Slack to a teamspace
+## Before you start
+You need to be a teamspace owner or admin to connect Slack. Pick the channels that should receive page updates, then choose which teamspace events to post.",2026-10-08T09:14:22Z,how-to,118,none
+PG-098,Weekly AI Platform sync - 2026-10-06,Team Policies,,https://www.notion.so/Weekly-AI-Platform-sync-2026-10-06-b84d2e6f1a3c4d5e9f0a1b2c3d4e5f71,"# Weekly AI Platform sync - 2026-10-06
+Sync moved to Thursday from next week, same time and room.",2026-10-06T16:02:45Z,meeting-notes,6,none
+PG-099,Refund policy for annual plans,Billing & Plans,,https://www.notion.so/Refund-policy-for-annual-plans-3f9a1c2e7b4d4e8a9c0f1b2d3e4f5a6b,"# Refund policy for annual plans
+## Eligibility
+Annual Plus and Business plans can be refunded within 30 days of purchase. Monthly plans are not refunded after the billing date has passed, so check the renewal date before you ask.",2026-09-22T11:47:03Z,policy,164,none
+PG-100,Refunds,Help Center,PG-014,https://www.notion.so/Refunds-2c8e4b1d9a6f4e3c8b2d5a7f1e9c0b4d,"# Refunds
+## Annual plans
+## Annual plans
+Annual plans can be refunded within 30 days of purchase.
+Monthly plans are not refundable after the billing date.",2026-09-29T08:30:51Z,faq,97,duplicate_heading
+PG-101,Inviting guests to a teamspace,Help Center,PG-022,https://www.notion.so/Inviting-guests-to-a-teamspace-d4f1a7c9e2b8403f6a5d1c9e7b2a0f38,"# Inviting guests to a teamspace
+## Permissions
+| Role | Can view | Can edit |
+|---|---|
+| Guest | yes | no |
+| Editor | yes | yes | extra
+| Admin | yes | yes | yes",2026-10-14T13:22:17Z,how-to,74,broken_table
+PG-102,Monthly plan billing dates,Billing & Plans,PG-040,https://www.notion.so/Monthly-plan-billing-dates-5e0b9d3a7c2f48e1b6a9d0c3f7e2b154,"# Monthly plan billing dates
+## When are charges posted?
+Monthly charges post on the day of the month you first subscribed. Charges made on the billing date are not refunded, even if you cancel the same day.",2026-09-17T10:05:39Z,faq,52,none
+PG-103,Owner account and billing contact,Billing & Plans,PG-040,https://www.notion.so/Owner-account-and-billing-contact-a9c4e2f7b1d35e8a0c6f9b2d4e7a1c63,"# Owner account and billing contact
+## Who can change billing details
+<div class=""callout"">Only the workspace owner account can change the billing contact, the payment method, or the tax ID on file.</div>",2026-10-02T15:48:26Z,policy,141,embedded_html
+PG-104,Team Policies offboarding checklist,Team Policies,,https://www.notion.so/Team-Policies-offboarding-checklist-1b7d6e3a9f2c4a58b0e3d7c9f1a6b2e5,"# Team Policies offboarding checklist
+## Remove access
+Within one business day of an exit, the team admin removes the person from every teamspace, revokes their Slack and Google Drive links, and moves any pages they own to a teammate. Their guest access is removed last, then",2026-10-19T09:31:04Z,policy,186,truncated_body
+PG-105,Security review for new integrations,Team Policies,,https://www.notion.so/Security-review-for-new-integrations-e8a2c5d1f9b74c3ea6d0f2b8c4e1a953,"# Security review for new integrations
+## Requirements
+Any third-party app must support SSO through the workspace identity provider. Workspace admin approval is required before the app is connected.",2026-10-27T14:10:58Z,policy,203,none
+PG-106,Weekly onboarding notes - 2026-10-13,Team Policies,PG-078,https://www.notion.so/Weekly-onboarding-notes-2026-10-13-6c3f9e1a5d8b4a72b1e6c0d9f4a3e827,"# Weekly onboarding notes - 2026-10-13
+## Action items
+## Action items
+Priya to send the seat list to billing. Marcus to book the teamspace walkthrough for new hires.",2026-10-13T17:26:40Z,meeting-notes,64,duplicate_heading
+PG-107,Setting page permissions,Help Center,PG-022,https://www.notion.so/Setting-page-permissions-4a0e7d2c9b5f4e16a8c3d1f7b9e2a064,"# Setting page permissions
+## Can edit and can view
+<details><summary>Steps</summary>Open the page, click Share, then set Can edit or Can view for each person.</details>",2026-10-30T12:19:33Z,how-to,128,embedded_html
+PG-108,Changing the plan tier,Billing & Plans,PG-040,https://www.notion.so/Changing-the-plan-tier-f2b6c8e0a4d93f17b5e2c9a1d6f0b483,"# Changing the plan tier
+## Upgrade
+Open billing settings, choose the new plan and confirm. The change applies at once.
+## Downgrade
+Downgrades take effect at the next billing date.",2026-09-25T07:55:12Z,how-to,89,none
+PG-109,Teamspace access reviews,Team Policies,,https://www.notion.so/Teamspace-access-reviews-0d9a5f3e8c1b4d27a6e4b9c2f8d1a570,"# Teamspace access reviews
+## Milestones
+| Milestone | Owner | Due |
+|---|---|
+| Export member list | Dana | 2026-11-20 |
+| Revoke stale guests | Omar | 2026-12-04 |",2026-11-03T10:42:09Z,project,157,broken_table
+PG-110,Google Drive integration FAQ,Help Center,PG-061,https://www.notion.so/Google-Drive-integration-FAQ-9e7c1b4f2a6d48e0c3b8f5a1d9e6c270,"# Google Drive integration FAQ
+## Which Drive files sync?
+Drive files appear as embeds. They do not copy into the page.
+## Can I link a Drive folder?
+Yes, paste the folder link into any page.",2026-09-21T16:08:44Z,faq,46,none
+PG-111,Why was my invoice higher this month?,Billing & Plans,PG-040,https://www.notion.so/Why-was-my-invoice-higher-this-month-c3a8f0d6e2b94a51d7c9e3f1a8b0d624,"# Why was my invoice higher this month?
+## Seat count changes
+Invoices are based on the number of paid seats at the start of each billing cycle. Seats added mid-cycle are charged pro-rata and the total shows the",2026-11-09T11:33:27Z,faq,58,truncated_body
+PG-112,Data retention for deleted pages,Team Policies,,https://www.notion.so/Data-retention-for-deleted-pages-8f4d2a9c1e7b43f0a5d8c6e2b9f1a037,"# Data retention for deleted pages
+## Scope
+## Scope
+Pages moved to Trash are kept for 30 days and can be restored by workspace owners. After that they are permanently deleted.",2026-10-22T08:14:55Z,policy,172,duplicate_heading
+PG-113,Guest access to Help Center drafts,Help Center,,https://www.notion.so/Guest-access-to-Help-Center-drafts-3b6e9c0a7d1f4e82b9a3c5d7e0f2b916,"## Can guests see Help Center drafts?
+No. Guests can only view published Help Center pages. Unpublished drafts are visible only to members of the Help Center teamspace who have edit access.",2026-09-30T14:50:21Z,faq,33,none
+PG-114,Admin roles and seat limits,Billing & Plans,,https://www.notion.so/Admin-roles-and-seat-limits-7d2f5b8e1c9a4f36d0e7b4a2c8f9e15d,"## Seat limits per plan
+| Plan | Admins | Seats |
+|---|---|
+| Plus | 2 | 10
+| Business | 5 | 50 | extra
+| Enterprise | 10 | unlimited |",2026-10-16T09:02:36Z,policy,147,broken_table
+PG-115,Onboarding checklist for new hires,Team Policies,PG-088,https://www.notion.so/Onboarding-checklist-for-new-hires-b5e1a9d4c7f2403ea8d6c1b9e3f5a720,"## New hire setup steps
+1. Accept the workspace invite from your manager.
+2. Join <span>#general</span> and your team channel in Slack.
+3. Open the onboarding page and tick each item as you finish it.",2026-10-05T13:37:48Z,how-to,112,embedded_html
+PG-116,Who to contact for security incidents,Team Policies,,https://www.notion.so/Who-to-contact-for-security-incidents-e4c0f8a2d6b17e59c3a1f0d8b4e7c96a,"## Who to contact
+Report suspected security incidents in the #security-incidents Slack channel right away.
+## Escalation
+If nobody replies within 30 minutes, page the on-call security engineer through the escalation tool.",2026-11-12T10:20:14Z,policy,95,none
+PG-117,Adding a teammate to a teamspace,Team Policies,PG-061,https://www.notion.so/Adding-a-teammate-to-a-teamspace-4c7e1a9b2d3f4e5a8b6c7d8e9f0a1b2c,"# Adding a teammate to a teamspace
+## Steps to invite a teammate
+1. Open Settings and click Members.
+2. Enter the email and pick Edit or View.
+3. Click Invite and check the seat count.",2026-10-03T09:14:52Z,how-to,118,none
+PG-118,Guest access review checklist,Team Policies,PG-058,https://www.notion.so/Guest-access-review-checklist-9e2b4f6a1c8d4b7e90a3f5c6d7e8f901,"# Guest access review checklist
+## Quarterly review
+| Guest | Owner | Last reviewed |
+|---|---|---|
+| Dana Liu | Mateo R. | 2026-10-01 |
+| Ops vendor | Leila S. |
+Remove any guest with no reviewed date, or ask the owner to confirm access.",2026-11-02T16:40:11Z,policy,164,broken_table
+PG-119,Weekly AI Platform sync - 2026-10-20,Team Policies,,https://www.notion.so/Weekly-AI-Platform-sync-2026-10-20-7a1d3e5f9b0c4d2e8f6a1b3c5d7e9f02,"Attendees: Noor, Dev, Priya and Sam. Action: Noor adds retrieval log fields to the Phoenix trace template by 2026-10-27.",2026-10-20T17:05:33Z,meeting-notes,6,none
+PG-120,Connecting Google Drive to a workspace,Help Center,PG-014,https://www.notion.so/Connecting-Google-Drive-to-a-workspace-b3e8d2c6f1a04e7b9d5c2a8f6e1b4d30,"# Connecting Google Drive to a workspace
+<div>
+## Connect the account
+<details><summary>Steps</summary>Open Settings, choose Connections, pick Google Drive and sign in with the workspace owner account.</details>
+</div>
+<span>Drive files appear in search after the first sync.</span>",2026-09-29T11:22:47Z,how-to,141,embedded_html
