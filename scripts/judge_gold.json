@@ -1,28 +1,168 @@
 {
-  "_about": "Which sections actually contain each answer, taken from output/complaint_trace.md. answerable=false means no page answers the question, so the correct behaviour is to say the docs don't cover it. need = groups of sections: retrieval is complete only if at least one section from EVERY group was retrieved. Used by scripts/judge_answers.py to split wrong answers into retrieval vs generation failures.",
-  "CMP-001": {"answerable": true,  "need": [["PG-002#1", "PG-099#1", "PG-001#1", "PG-100#1"]]},
-  "CMP-002": {"answerable": false, "need": []},
-  "CMP-003": {"answerable": false, "need": []},
-  "CMP-004": {"answerable": true,  "need": [["PG-094#1", "PG-078#1"]]},
-  "CMP-005": {"answerable": true,  "need": [["PG-050#1"]]},
-  "CMP-006": {"answerable": true,  "need": [["PG-013#1"], ["PG-002#1", "PG-099#1", "PG-001#1", "PG-100#1"]]},
-  "CMP-007": {"answerable": true,  "need": [["PG-031#1", "PG-062#1"]]},
-  "CMP-008": {"answerable": false, "need": []},
-  "CMP-009": {"answerable": true,  "need": [["PG-067#1"]]},
-  "CMP-010": {"answerable": true,  "need": [["PG-120#1", "PG-012#1", "PG-082#1"]]},
-  "CMP-011": {"answerable": false, "need": []},
-  "CMP-012": {"answerable": false, "need": []},
-  "CMP-013": {"answerable": false, "need": []},
-  "CMP-014": {"answerable": true,  "need": [["PG-083#1"]]},
-  "CMP-015": {"answerable": true,  "need": [["PG-010#1"]]},
-  "CMP-016": {"answerable": false, "need": []},
-  "CMP-017": {"answerable": true,  "need": [["PG-003#1", "PG-108#1"]]},
-  "CMP-018": {"answerable": false, "need": []},
-  "CMP-019": {"answerable": true,  "need": [["PG-027#1"]]},
-  "CMP-020": {"answerable": false, "need": []},
-  "CMP-021": {"answerable": false, "need": []},
-  "CMP-022": {"answerable": false, "need": []},
-  "CMP-023": {"answerable": false, "need": []},
-  "CMP-024": {"answerable": false, "need": []},
-  "CMP-025": {"answerable": false, "need": []}
+ "_about": "Which sections actually contain each answer, taken from output/complaint_trace.md. answerable=false means no page answers the question, so the correct behaviour is to say the docs don't cover it. need = groups of sections: retrieval is complete only if at least one section from EVERY group was retrieved. Used by scripts/judge_answers.py to split wrong answers into retrieval vs generation failures.",
+ "CMP-001": {
+  "answerable": true,
+  "need": [
+   [
+    "PG-002#1",
+    "PG-099#1",
+    "PG-001#1",
+    "PG-100#1"
+   ]
+  ]
+ },
+ "CMP-002": {
+  "answerable": false,
+  "need": []
+ },
+ "CMP-003": {
+  "answerable": false,
+  "need": []
+ },
+ "CMP-004": {
+  "answerable": true,
+  "need": [
+   [
+    "PG-094#1",
+    "PG-078#1"
+   ]
+  ]
+ },
+ "CMP-005": {
+  "answerable": true,
+  "need": [
+   [
+    "PG-050#1"
+   ]
+  ]
+ },
+ "CMP-006": {
+  "answerable": true,
+  "need": [
+   [
+    "PG-013#1"
+   ],
+   [
+    "PG-002#1",
+    "PG-099#1",
+    "PG-001#1",
+    "PG-100#1"
+   ]
+  ]
+ },
+ "CMP-007": {
+  "answerable": true,
+  "need": [
+   [
+    "PG-031#1",
+    "PG-062#1"
+   ]
+  ]
+ },
+ "CMP-008": {
+  "answerable": false,
+  "need": []
+ },
+ "CMP-009": {
+  "answerable": true,
+  "need": [
+   [
+    "PG-067#1"
+   ]
+  ]
+ },
+ "CMP-010": {
+  "answerable": true,
+  "need": [
+   [
+    "PG-120#1",
+    "PG-012#1",
+    "PG-082#1"
+   ]
+  ]
+ },
+ "CMP-011": {
+  "answerable": false,
+  "need": []
+ },
+ "CMP-012": {
+  "answerable": true,
+  "need": [
+   [
+    "PG-005#1"
+   ]
+  ],
+  "changed": "Was answerable=false. Corrected after the first judge run: the reference answer in trace_judgments.json names the approver from PG-005#1 (\"Owner approval is needed before inviting a guest\"), so a page does answer who approves."
+ },
+ "CMP-013": {
+  "answerable": false,
+  "need": []
+ },
+ "CMP-014": {
+  "answerable": true,
+  "need": [
+   [
+    "PG-083#1"
+   ]
+  ]
+ },
+ "CMP-015": {
+  "answerable": true,
+  "need": [
+   [
+    "PG-010#1"
+   ]
+  ]
+ },
+ "CMP-016": {
+  "answerable": false,
+  "need": [],
+  "review_note": "Contested: the judge marked it down for omitting downgrade timing (PG-003#1, from the reference answer), but the question asks which clause covers refunds and the agent correctly says no page covers that."
+ },
+ "CMP-017": {
+  "answerable": true,
+  "need": [
+   [
+    "PG-003#1",
+    "PG-108#1"
+   ]
+  ],
+  "review_note": "Contested: the missed fact (credits on the next invoice, not paid to a card) comes from PG-085#1, a seat-removal page; whether it applies to a plan downgrade is ambiguous."
+ },
+ "CMP-018": {
+  "answerable": false,
+  "need": []
+ },
+ "CMP-019": {
+  "answerable": true,
+  "need": [
+   [
+    "PG-027#1"
+   ]
+  ]
+ },
+ "CMP-020": {
+  "answerable": false,
+  "need": []
+ },
+ "CMP-021": {
+  "answerable": false,
+  "need": []
+ },
+ "CMP-022": {
+  "answerable": false,
+  "need": []
+ },
+ "CMP-023": {
+  "answerable": false,
+  "need": []
+ },
+ "CMP-024": {
+  "answerable": false,
+  "need": []
+ },
+ "CMP-025": {
+  "answerable": false,
+  "need": []
+ }
 }

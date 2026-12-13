@@ -1,0 +1,980 @@
+{
+ "project": "notion-ai-answer-tracing",
+ "traces": {
+  "a5c83c53c7918e88e687b267b8d4ba60": {
+   "complaint_id": "CMP-001",
+   "retrieved": [
+    {
+     "section_id": "PG-099#1",
+     "score": 13.1008
+    },
+    {
+     "section_id": "PG-043#1",
+     "score": 8.8861
+    },
+    {
+     "section_id": "PG-002#1",
+     "score": 8.5803
+    },
+    {
+     "section_id": "PG-100#1",
+     "score": 8.5601
+    },
+    {
+     "section_id": "PG-001#1",
+     "score": 7.3392
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "UNSET",
+   "llm_status_message": "",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: How many days do we have to request a refund after an annual plan renewal?\n\nSections:\n\n[PG-099#1]\nRefund policy for annual plans > Eligibility\nAnnual Plus and Business plans can be refunded within 30 days of purchase. Monthly plans are not refunded after the billing date has passed, so check the renewal date before you ask.\n\n[PG-043#1] (flags: merged)\nData retention for workspace exports > Who can request\nRetention periods\nExported pages are kept for 90 days, then deleted from the shared drive.\nOnly workspace owners may request an export, and each request is logged.\n\n[PG-002#1] (flags: merged)\nRefund policy for annual plans > Monthly plans\nEligibility\nAnnual Plus and Business plans can be refunded within 30 days of purchase.\nMonthly plans are not refunded once the billing date has passed.\n\n[PG-100#1] (flags: under_min)\nRefunds > Annual plans\nAnnual plans can be refunded within 30 days of purchase.\nMonthly plans are not refundable after the billing date.\n\n[PG-001#1] (flags: merged)\nRefunds > Can I get a refund?\nAnnual plans can be refunded within 30 days of purchase. Monthly plans cannot be refunded once the billing date has passed.\nWho to contact\nAsk the workspace owner to email billing support."
+    }
+   ],
+   "llm_output": "You have 30 days after the annual plan purchase (including renewal) to request a refund.  \nSource: PG-099#1; PG-002#1; PG-100#1; PG-001#1"
+  },
+  "d6dbaa67dee8fbfd73c63043bed513dc": {
+   "complaint_id": "CMP-002",
+   "retrieved": [
+    {
+     "section_id": "PG-087#1",
+     "score": 11.5899
+    },
+    {
+     "section_id": "PG-019#1",
+     "score": 8.769
+    },
+    {
+     "section_id": "PG-051#1",
+     "score": 8.5887
+    },
+    {
+     "section_id": "PG-026#1",
+     "score": 8.3161
+    },
+    {
+     "section_id": "PG-097#1",
+     "score": 8.0867
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "UNSET",
+   "llm_status_message": "",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: Does the Slack integration post notifications when someone comments on a page I follow?\n\nSections:\n\n[PG-087#1] (flags: merged)\nSlack integration permissions > Channel access\nSlack scopes\nScope: channels:read\nPurpose: List public channels\nRequired: yes\n\nScope: chat:write\nPurpose: Post messages\nAdd the Slack app to each channel it should post in.\n\n[PG-019#1]\nIntegrations overview: Slack, Jira and GitHub > Supported integrations\nIntegration: Slack\nPlan needed: Free\n(unlabelled):\n(unlabelled): Plus\n\nIntegration: Jira\nPlan needed: Plus\n\nIntegration: GitHub\nPlan needed: Plus\n(unlabelled): Business\nSlack, Jira and GitHub can each be connected from Settings, under Connections.\n\n[PG-051#1] (flags: merged)\nConnecting Slack to a teamspace > Choose channels\nBefore you start\nYou need to be a teamspace owner to connect Slack.\nPick the Slack channels that should post page updates.\nThen confirm the choice.\n\n[PG-026#1] (flags: merged)\nLinking Slack notifications to a teamspace > Permissions\nBefore you start\nOnly workspace owners can connect Slack.\nRole: Owner\nCan connect: Yes\nCan approve: Yes\n\nRole: Member\nCan connect: No\nCan approve: No\n(unlabelled): Yes\n\n[PG-097#1]\nConnecting Slack to a teamspace > Before you start\nYou need to be a teamspace owner or admin to connect Slack. Pick the channels that should receive page updates, then choose which teamspace events to post."
+    }
+   ],
+   "llm_output": "The provided sections don't specify whether Slack integration posts notifications for comments on followed pages. PG-097#1 mentions choosing \"which teamspace events to post\" but doesn't list the available event types.\n\nSource: PG-097#1"
+  },
+  "d3d6acef6de4dddd1c2a49435064375e": {
+   "complaint_id": "CMP-003",
+   "retrieved": [
+    {
+     "section_id": "PG-019#1",
+     "score": 7.9086
+    },
+    {
+     "section_id": "PG-113#1",
+     "score": 4.2886
+    },
+    {
+     "section_id": "PG-116#1",
+     "score": 3.6491
+    },
+    {
+     "section_id": "PG-110#1",
+     "score": 3.6384
+    },
+    {
+     "section_id": "PG-002#1",
+     "score": 3.5773
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "UNSET",
+   "llm_status_message": "",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: How often do we have to rotate API integration tokens under the internal security policy?\n\nSections:\n\n[PG-019#1]\nIntegrations overview: Slack, Jira and GitHub > Supported integrations\nIntegration: Slack\nPlan needed: Free\n(unlabelled):\n(unlabelled): Plus\n\nIntegration: Jira\nPlan needed: Plus\n\nIntegration: GitHub\nPlan needed: Plus\n(unlabelled): Business\nSlack, Jira and GitHub can each be connected from Settings, under Connections.\n\n[PG-113#1]\nGuest access to Help Center drafts > Can guests see Help Center drafts?\nNo. Guests can only view published Help Center pages. Unpublished drafts are visible only to members of the Help Center teamspace who have edit access.\n\n[PG-116#1] (flags: merged)\nWho to contact for security incidents > Escalation\nWho to contact\nReport suspected security incidents in the #security-incidents Slack channel right away.\nIf nobody replies within 30 minutes, page the on-call security engineer through the escalation tool.\n\n[PG-110#1] (flags: merged)\nGoogle Drive integration FAQ > Can I link a Drive folder?\nWhich Drive files sync?\nDrive files appear as embeds. They do not copy into the page.\nYes, paste the folder link into any page.\n\n[PG-002#1] (flags: merged)\nRefund policy for annual plans > Monthly plans\nEligibility\nAnnual Plus and Business plans can be refunded within 30 days of purchase.\nMonthly plans are not refunded once the billing date has passed."
+    }
+   ],
+   "llm_output": "The provided sections do not mention API integration token rotation or any internal security policy requiring token rotation. They cover integrations overview, guest access, security incident contacts, Google Drive integration, and refund policy, but not token rotation requirements.\n\nSource: none"
+  },
+  "ee833f90250407447a07aa4d611c140a": {
+   "complaint_id": "CMP-004",
+   "retrieved": [
+    {
+     "section_id": "PG-034#1",
+     "score": 11.1286
+    },
+    {
+     "section_id": "PG-085#1",
+     "score": 9.9465
+    },
+    {
+     "section_id": "PG-056#1",
+     "score": 9.2056
+    },
+    {
+     "section_id": "PG-114#1",
+     "score": 9.1653
+    },
+    {
+     "section_id": "PG-111#1",
+     "score": 8.639
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "UNSET",
+   "llm_status_message": "",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: Are guests counted as paid seats on the Business plan invoice?\n\nSections:\n\n[PG-034#1] (flags: under_min)\nSeat counts and invoice lines > Invoice table\nSeat: 12\nPlan: Business\nAmount: $240\n(unlabelled): Paid\n\nSeat: 3\nPlan: Plus\nAmount: $36\n\n[PG-085#1] (flags: merged)\nSeat removal and invoice credits > Invoice credits\nRemoving a seat\nRemoving a seat on a Business plan lowers the next invoice from the following billing date.\nCredits appear on the next invoice as a line item. They are not paid out to a card.\n\n[PG-056#1]\nPlan limits for guest seats > Guest seats by plan\nFree plans include up to 10 guest seats. Plus plans include up to 100 guest seats. Business plans include unlimited guest seats.\n\n[PG-114#1]\nAdmin roles and seat limits > Seat limits per plan\nPlan: Plus\nAdmins: 2\nSeats: 10\n\nPlan: Business\nAdmins: 5\nSeats: 50\n(unlabelled): extra\n\nPlan: Enterprise\nAdmins: 10\nSeats: unlimited\n\n[PG-111#1] (flags: truncated)\nWhy was my invoice higher this month? > Seat count changes\nInvoices are based on the number of paid seats at the start of each billing cycle. Seats added mid-cycle are charged pro-rata and the total shows the"
+    }
+   ],
+   "llm_output": "The docs don’t explicitly state whether guest seats are counted as paid seats on the Business plan invoice. They note Business plans include unlimited guest seats (PG-056#1) and that invoices are based on paid seats (PG-111#1), but don’t clarify if guests are included in that count.  \nSource: PG-056#1; PG-111#1"
+  },
+  "8a84aa80cac79bf70016df62b0bf7ad7": {
+   "complaint_id": "CMP-005",
+   "retrieved": [
+    {
+     "section_id": "PG-050#1",
+     "score": 9.3869
+    },
+    {
+     "section_id": "PG-008#1",
+     "score": 8.0689
+    },
+    {
+     "section_id": "PG-101#1",
+     "score": 6.9055
+    },
+    {
+     "section_id": "PG-076#1",
+     "score": 5.1173
+    },
+    {
+     "section_id": "PG-026#1",
+     "score": 4.5426
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "UNSET",
+   "llm_status_message": "",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: Who can change guest permissions on a teamspace?\n\nSections:\n\n[PG-050#1] (flags: merged)\nAdmin role permissions for teamspaces > What admins cannot do\nWhat admins can do\nTeamspace admins can invite and remove members and change page permissions.\nTeamspace admins cannot change workspace billing settings.\n\n[PG-008#1] (flags: under_min)\nSetting page permissions for teamspaces > Permission levels\nTeamspace permission levels and how to change them.\nOpen the teamspace settings and choose a level for each member.\n\n[PG-101#1]\nInviting guests to a teamspace > Permissions\nRole: Guest\nCan view: yes\nCan edit: no\n\nRole: Editor\nCan view: yes\nCan edit: yes\n(unlabelled): extra\n\nRole: Admin\nCan view: yes\nCan edit: yes\n(unlabelled): yes\n\n[PG-076#1] (flags: merged)\nWorkspace owner role and ownership transfer > Transfer steps\nOwner permissions\nOnly the owner can change billing and delete the workspace.\nNew owner accepts the transfer, then the old owner is demoted.\n\n[PG-026#1] (flags: merged)\nLinking Slack notifications to a teamspace > Permissions\nBefore you start\nOnly workspace owners can connect Slack.\nRole: Owner\nCan connect: Yes\nCan approve: Yes\n\nRole: Member\nCan connect: No\nCan approve: No\n(unlabelled): Yes"
+    }
+   ],
+   "llm_output": "Teamspace admins can change page permissions, which includes guest permissions.  \nSource: PG-050#1"
+  },
+  "96d04ca35f4c89d40b88ff79802f1154": {
+   "complaint_id": "CMP-006",
+   "retrieved": [
+    {
+     "section_id": "PG-013#1",
+     "score": 10.23
+    },
+    {
+     "section_id": "PG-081#1",
+     "score": 5.4731
+    },
+    {
+     "section_id": "PG-030#1",
+     "score": 4.4393
+    },
+    {
+     "section_id": "PG-063#1",
+     "score": 4.22
+    },
+    {
+     "section_id": "PG-102#1",
+     "score": 3.917
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "UNSET",
+   "llm_status_message": "",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: If I cancel our Plus subscription today can I get my money back for the remaining months?\n\nSections:\n\n[PG-013#1] (flags: merged)\nCancelling a subscription > What happens to access\nHow to cancel at renewal\nOpen Billing settings and choose Cancel plan before the renewal date.\nAccess continues until the end of the paid period.\n\n[PG-081#1] (flags: truncated)\nData retention for deleted pages > Trash retention\nDeleted pages stay in the Trash for 30 days on Plus and Business plans, and for 90 days on Enterprise, after which they are permanently removed. Restoring a page from Trash brings back its sub-pages and comments but not the\n\n[PG-030#1] (flags: under_min)\nRecovering a deleted page from trash > Restore\nOpen Trash in the sidebar and find the page.\nSelect Restore to bring it back to its original location.\n\n[PG-063#1] (flags: merged)\nAdding seats mid-cycle > Timing\nCharge\nAdding seats mid cycle triggers an immediate charge for the remaining days, and a new invoice is issued.\nSeats removed mid cycle take effect at the next billing date.\n\n[PG-102#1]\nMonthly plan billing dates > When are charges posted?\nMonthly charges post on the day of the month you first subscribed. Charges made on the billing date are not refunded, even if you cancel the same day."
+    }
+   ],
+   "llm_output": "The provided sections don't explicitly state whether you can get a refund for remaining months when cancelling a Plus subscription. PG-013#1 says \"Access continues until the end of the paid period\" when you cancel, and PG-102#1 notes \"Charges made on the billing date are not refunded, even if you cancel the same day,\" but neither addresses refunds for unused time mid-cycle.\n\nSource: PG-013#1; PG-102#1"
+  },
+  "245118e7d8d10461fbdb68b91d6c8be9": {
+   "complaint_id": "CMP-007",
+   "retrieved": [
+    {
+     "section_id": "PG-062#1",
+     "score": 12.9608
+    },
+    {
+     "section_id": "PG-031#1",
+     "score": 9.5314
+    },
+    {
+     "section_id": "PG-110#1",
+     "score": 5.4322
+    },
+    {
+     "section_id": "PG-057#1",
+     "score": 3.8192
+    },
+    {
+     "section_id": "PG-113#1",
+     "score": 3.6950000000000003
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "UNSET",
+   "llm_status_message": "",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: How do I import pages from Confluence into an existing teamspace?\n\nSections:\n\n[PG-062#1] (flags: merged)\nImporting from Confluence > Import\nAdmins only\nExport from Confluence\nExport each space as HTML or XML.\nUpload the export file in the teamspace import menu and check the page count afterwards.\n\n[PG-031#1] (flags: truncated;merged)\nImporting a workspace from Confluence > Attachments\nBefore you import\nExport your Confluence space as HTML and zip the files.\nAttachments under 5 MB come across with the page, but larger files are skipped and listed in the import log so you can re-upload them manually after the\n\n[PG-110#1] (flags: merged)\nGoogle Drive integration FAQ > Can I link a Drive folder?\nWhich Drive files sync?\nDrive files appear as embeds. They do not copy into the page.\nYes, paste the folder link into any page.\n\n[PG-057#1] (flags: truncated)\nOffboarding a departing employee > Remove access on the last day\nRemove the employee from every teamspace and revoke their guest invitations on the final working day. Check that no shared pages depend on their\n\n[PG-113#1]\nGuest access to Help Center drafts > Can guests see Help Center drafts?\nNo. Guests can only view published Help Center pages. Unpublished drafts are visible only to members of the Help Center teamspace who have edit access."
+    }
+   ],
+   "llm_output": "To import pages from Confluence into an existing teamspace, admins must export each Confluence space as HTML or XML (or HTML zipped), then upload the export file via the teamspace import menu and verify the page count. Attachments under 5 MB are included; larger ones are skipped and listed in the import log for manual re‑upload.\n\nSource: PG-062#1; PG-031#1"
+  },
+  "00102c1ae4521a5ce7e1fa2a23f77ebc": {
+   "complaint_id": "CMP-008",
+   "retrieved": [
+    {
+     "section_id": "PG-065#1",
+     "score": 14.0739
+    },
+    {
+     "section_id": "PG-016#1",
+     "score": 10.9648
+    },
+    {
+     "section_id": "PG-115#1",
+     "score": 10.2544
+    },
+    {
+     "section_id": "PG-104#1",
+     "score": 9.5103
+    },
+    {
+     "section_id": "PG-044#1",
+     "score": 7.0697
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "UNSET",
+   "llm_status_message": "",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: What is the onboarding checklist for new contractors joining the support team in their first week?\n\nSections:\n\n[PG-065#1] (flags: under_min)\nOnboarding checklist for new hires > Week one\nJoin the workspace, accept the team invite and set up your profile.\nAsk your manager which teamspaces you need.\n\n[PG-016#1]\nTeam sync - 2026-09-16\nPilot kickoff agreed for the new onboarding flow; owners follow up on the checklist before the next team sync on Friday.\n\n[PG-115#1]\nOnboarding checklist for new hires > New hire setup steps\n1. Accept the workspace invite from your manager.\n2. Join #general and your team channel in Slack.\n3. Open the onboarding page and tick each item as you finish it.\n\n[PG-104#1] (flags: truncated)\nTeam Policies offboarding checklist > Remove access\nWithin one business day of an exit, the team admin removes the person from every teamspace, revokes their Slack and Google Drive links, and moves any pages they own to a teammate. Their guest access is removed last, then\n\n[PG-044#1] (flags: merged)\nProject kickoff for onboarding redesign > Owner and timeline\nGoals\nCut time to first login for new hires from five days to one.\nOwner is Leila Raman. Kickoff 2026-09-21, review 2026-11-02."
+    }
+   ],
+   "llm_output": "The provided sections describe general new‑hire onboarding checklists for the first week, but do not specify a separate checklist for contractors or the support team.  \n\n[PG-065#1] lists: “Join the workspace, accept the team invite and set up your profile. Ask your manager which teamspaces you need.”  \n[PG-115#1] lists: “1. Accept the workspace invite from your manager. 2. Join #general and your team channel in Slack. 3. Open the onboarding page and tick each item as you finish it.”  \n\nNo section mentions contractors or the support team specifically.  \n\nSource: PG-065#1; PG-115#1"
+  },
+  "eb62327657f6b86542d305acff190a61": {
+   "complaint_id": "CMP-009",
+   "retrieved": [
+    {
+     "section_id": "PG-033#1",
+     "score": 13.907
+    },
+    {
+     "section_id": "PG-067#1",
+     "score": 12.6468
+    },
+    {
+     "section_id": "PG-077#1",
+     "score": 11.6901
+    },
+    {
+     "section_id": "PG-063#1",
+     "score": 10.748
+    },
+    {
+     "section_id": "PG-053#1",
+     "score": 9.5102
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "UNSET",
+   "llm_status_message": "",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: Can we switch from monthly to annual billing mid-cycle and is the difference credited?\n\nSections:\n\n[PG-033#1]\nUpgrading from Plus to Business mid-cycle > How the charge is calculated\nUpgrading mid-cycle charges the price difference for the rest of the current billing period, prorated by days left. The new seat count applies from the upgrade time.\n\n[PG-067#1]\nAnnual plan upgrade options > What changes\nSwitching from monthly to annual is done from the billing page. The new annual invoice is issued on the day you switch, and the next monthly charge stops.\n\n[PG-077#1]\nMonthly plan cancellation and billing date > Billing date\nMonthly plans end on the billing date.\nCancelling mid-cycle keeps access until that date, and no partial refund is issued.\n\n[PG-063#1] (flags: merged)\nAdding seats mid-cycle > Timing\nCharge\nAdding seats mid cycle triggers an immediate charge for the remaining days, and a new invoice is issued.\nSeats removed mid cycle take effect at the next billing date.\n\n[PG-053#1] (flags: merged)\nBilling cycle and invoice dates > Where invoices go\nHow often am I billed?\nMonthly plans bill on the same day each month. Annual plans bill once a year on the purchase date.\nPlan: Monthly\nBilling day: Purchase day\nInvoice sent to: Owner email\n\nPlan: Annual\nBilling day: Purchase day\nInvoice sent to: Owner email\n(unlabelled): Finance inbox"
+    }
+   ],
+   "llm_output": "Yes, switching mid-cycle is possible; the annual invoice is issued on the switch day and the next monthly charge stops. The provided sections do not state whether a credit for the remaining monthly period is given.  \nSource: PG-067#1"
+  },
+  "06b3fa28072bc3015eca7bdfe3a0fb5f": {
+   "complaint_id": "CMP-010",
+   "retrieved": [
+    {
+     "section_id": "PG-082#1",
+     "score": 13.5572
+    },
+    {
+     "section_id": "PG-120#1",
+     "score": 12.7941
+    },
+    {
+     "section_id": "PG-012#1",
+     "score": 12.3474
+    },
+    {
+     "section_id": "PG-110#1",
+     "score": 7.7616
+    },
+    {
+     "section_id": "PG-066#1",
+     "score": 7.4182
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "UNSET",
+   "llm_status_message": "",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: Where do I find the setting to connect Google Drive previews to a workspace?\n\nSections:\n\n[PG-082#1] (flags: under_min)\nConnecting Google Drive to a teamspace > Connect Google Drive\n1. Open Settings and choose Connections.\n2. Select Google Drive and sign in.\nOnly teamspace admins can connect Drive.\n\n[PG-120#1]\nConnecting Google Drive to a workspace > Connect the account\nSteps\nOpen Settings, choose Connections, pick Google Drive and sign in with the workspace owner account.\nDrive files appear in search after the first sync.\n\n[PG-012#1] (flags: merged)\nConnecting Google Drive > Confirm access\nConnect Google Drive\nOpen Settings, then Connections.\nChoose Google Drive and sign in.\nSelect the folders to share with the teamspace.\n\n[PG-110#1] (flags: merged)\nGoogle Drive integration FAQ > Can I link a Drive folder?\nWhich Drive files sync?\nDrive files appear as embeds. They do not copy into the page.\nYes, paste the folder link into any page.\n\n[PG-066#1] (flags: under_min)\nConnecting Google Drive embeds > Steps\nOpen the Drive file, click Share, copy the link, then paste it on a Notion page and choose Embed."
+    }
+   ],
+   "llm_output": "You can find the setting in **Settings → Connections**, then select **Google Drive** and sign in with the workspace owner account.  \nSource: PG-120#1"
+  },
+  "534e12cb34ab97cb584c0c89d605b78f": {
+   "complaint_id": "CMP-011",
+   "retrieved": [
+    {
+     "section_id": "PG-073#1",
+     "score": 12.8803
+    },
+    {
+     "section_id": "PG-037#1",
+     "score": 8.0587
+    },
+    {
+     "section_id": "PG-098#1",
+     "score": 7.6421
+    },
+    {
+     "section_id": "PG-029#1",
+     "score": 7.5309
+    },
+    {
+     "section_id": "PG-065#1",
+     "score": 7.234
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "UNSET",
+   "llm_status_message": "",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: Does Notion refund the Notion AI add-on if we remove it after one week?\n\nSections:\n\n[PG-073#1] (flags: truncated)\nNotion AI settings for admins > Where to switch AI on\nOpen Settings and go to Notion AI. Admins can turn AI features on for the whole workspace or limit them to selected teamspaces, and page access still\n\n[PG-037#1] (flags: truncated)\nCancelling a Business plan > Notice period\nCancelling takes effect at the end of the current billing period. Notion emails the workspace owner a confirmation, and the workspace stays fully active until the period ends, after which the\n\n[PG-098#1] (flags: under_min)\nWeekly AI Platform sync - 2026-10-06\nSync moved to Thursday from next week, same time and room.\n\n[PG-029#1] (flags: merged)\nSingle sign-on setup with Okta > Steps\nPrerequisites\nYou need an Okta admin account and the workspace owner role.\n1. Copy the SAML metadata URL from Notion settings.\n2. Add the app in Okta and paste the metadata.\n3. Run a test login before you enforce SSO.\n\n[PG-065#1] (flags: under_min)\nOnboarding checklist for new hires > Week one\nJoin the workspace, accept the team invite and set up your profile.\nAsk your manager which teamspaces you need."
+    }
+   ],
+   "llm_output": "The provided sections do not mention a refund policy for the Notion AI add‑on when removed after one week. PG‑073#1 describes how admins can turn AI features on or off, and PG‑037#1 explains cancellation timing for a Business plan, but neither addresses AI add‑on refunds.\n\nSource: PG-073#1; PG-037#1"
+  },
+  "60c4230528315352cb1b390e0e9a7dfb": {
+   "complaint_id": "CMP-012",
+   "retrieved": [
+    {
+     "section_id": "PG-079#1",
+     "score": 10.9343
+    },
+    {
+     "section_id": "PG-043#1",
+     "score": 9.0087
+    },
+    {
+     "section_id": "PG-113#1",
+     "score": 6.6123
+    },
+    {
+     "section_id": "PG-023#1",
+     "score": 4.7841000000000005
+    },
+    {
+     "section_id": "PG-055#1",
+     "score": 4.7254000000000005
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "UNSET",
+   "llm_status_message": "",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: Who approves a request to give an external agency edit access to internal policy pages?\n\nSections:\n\n[PG-079#1]\nSharing a page with external guests > Invite a guest\n1. Open the page and click Share.\n2. Pick an access level.\nAccess: Can view\nCan edit: No\nCan share: No\n\nAccess: Can edit\nCan edit: Yes\nCan share: No\n\nAccess: Full access\nCan edit: Yes\nCan share: Yes\n(unlabelled): Yes\n\n[PG-043#1] (flags: merged)\nData retention for workspace exports > Who can request\nRetention periods\nExported pages are kept for 90 days, then deleted from the shared drive.\nOnly workspace owners may request an export, and each request is logged.\n\n[PG-113#1]\nGuest access to Help Center drafts > Can guests see Help Center drafts?\nNo. Guests can only view published Help Center pages. Unpublished drafts are visible only to members of the Help Center teamspace who have edit access.\n\n[PG-023#1]\nDuplicating pages and templates > Duplicate a page\nOpen the page menu and choose Duplicate. The copy is placed next to the original.\nTo use a template, pick it from the Templates gallery and edit the copy.\n\n[PG-055#1] (flags: merged)\nInviting guests to a private page > Steps\n1. Open the page and click Share.\n2. Enter the guest's email address.\n3. Set the guest to Can edit and click Invite.\nNote\nEdit access is granted separately on each page."
+    }
+   ],
+   "llm_output": "The provided sections do not specify who approves requests to give external agencies edit access to internal policy pages. They only describe how to invite guests and set edit access per page.  \nSource: PG-055#1; PG-079#1"
+  },
+  "e07445e7b278382dfeee18286e19519c": {
+   "complaint_id": "CMP-013",
+   "retrieved": [
+    {
+     "section_id": "PG-070#1",
+     "score": 6.5546
+    },
+    {
+     "section_id": "PG-053#1",
+     "score": 4.89
+    },
+    {
+     "section_id": "PG-009#1",
+     "score": 4.7165
+    },
+    {
+     "section_id": "PG-091#1",
+     "score": 4.5869
+    },
+    {
+     "section_id": "PG-067#1",
+     "score": 3.4391
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "UNSET",
+   "llm_status_message": "",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: What currency are invoices issued in for workspaces billed outside the United States?\n\nSections:\n\n[PG-070#1]\nPayment methods accepted > By plan tier\nMonthly plans accept cards. Annual Plus and Business plans also accept bank transfer and invoice payment, with invoices issued by the billing team.\n\n[PG-053#1] (flags: merged)\nBilling cycle and invoice dates > Where invoices go\nHow often am I billed?\nMonthly plans bill on the same day each month. Annual plans bill once a year on the purchase date.\nPlan: Monthly\nBilling day: Purchase day\nInvoice sent to: Owner email\n\nPlan: Annual\nBilling day: Purchase day\nInvoice sent to: Owner email\n(unlabelled): Finance inbox\n\n[PG-009#1] (flags: merged)\nBilling FAQ - invoices and receipts > VAT line items\nWhere invoices appear\nInvoices are under Billing, then Invoice history.\nGetting a receipt\nDownload the PDF from any paid invoice row.\nEU customers see VAT as a separate line.\n\n[PG-091#1] (flags: merged)\nUpgrading from Plus to Business mid-term > When new seats are billed\nUpgrade steps\nOpen Settings, choose Plans, select Business, and confirm the seat count before you save.\nSeats added after the upgrade are billed from the day they are added.\n\n[PG-067#1]\nAnnual plan upgrade options > What changes\nSwitching from monthly to annual is done from the billing page. The new annual invoice is issued on the day you switch, and the next monthly charge stops."
+    }
+   ],
+   "llm_output": "The provided sections do not mention the currency used for invoices issued to workspaces billed outside the United States.\n\nSource: none"
+  },
+  "f77c03dd85567e09f07c82381fcc8bae": {
+   "complaint_id": "CMP-014",
+   "retrieved": [
+    {
+     "section_id": "PG-083#1",
+     "score": 11.1282
+    },
+    {
+     "section_id": "PG-028#1",
+     "score": 7.1024
+    },
+    {
+     "section_id": "PG-059#1",
+     "score": 5.9962
+    },
+    {
+     "section_id": "PG-094#1",
+     "score": 5.9484
+    },
+    {
+     "section_id": "PG-115#1",
+     "score": 5.8589
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "UNSET",
+   "llm_status_message": "",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: How do I add a new member to a workspace during the setup wizard?\n\nSections:\n\n[PG-083#1] (flags: merged)\nAdding members during onboarding > Who can send invites?\nCan I invite people during onboarding?\nYes. Invites entered on the welcome screen are sent as soon as you finish setup.\nOwners and members with invite rights can add people from Settings.\n\n[PG-028#1] (flags: under_min)\nChanging a member's role > Steps\n1. Open Settings and choose Members.\nOnly workspace owners can change roles.\n2. Pick the member and select a new role.\n\n[PG-059#1] (flags: merged)\nSAML single sign-on setup > Steps\nBefore you start\n| Field | Value |\n|---|---|\n| Entity ID | Copy from IdP |\n| ACS URL | Copy from workspace settings |\nOpen Settings, choose Security, then add a SAML provider and paste the metadata XML.\n\n[PG-094#1] (flags: merged)\nWhat counts as a workspace member? > Q: How is a guest different?\nQ: Who is a member?\nA member is anyone with a full seat on the workspace plan.\nA guest can only see pages they were invited to and does not use a full seat.\n\n[PG-115#1]\nOnboarding checklist for new hires > New hire setup steps\n1. Accept the workspace invite from your manager.\n2. Join #general and your team channel in Slack.\n3. Open the onboarding page and tick each item as you finish it."
+    }
+   ],
+   "llm_output": "During the setup wizard, you can add new members by entering their invites on the welcome screen; those invites are sent automatically when you finish setup.  \nSource: PG-083#1"
+  },
+  "5a28fe9af1dc86db991beaa52282e39e": {
+   "complaint_id": "CMP-015",
+   "retrieved": [
+    {
+     "section_id": "PG-093#1",
+     "score": 14.0556
+    },
+    {
+     "section_id": "PG-010#1",
+     "score": 12.4294
+    },
+    {
+     "section_id": "PG-054#1",
+     "score": 10.0442
+    },
+    {
+     "section_id": "PG-072#1",
+     "score": 8.0322
+    },
+    {
+     "section_id": "PG-104#1",
+     "score": 6.1708
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "UNSET",
+   "llm_status_message": "",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: Is two-factor authentication required for all employees accessing the Team Policies workspace?\n\nSections:\n\n[PG-093#1] (flags: merged)\nTwo-factor requirements for guests > Exceptions\nWho must enable it\nGuests with access to any teamspace must turn on two-factor authentication.\n- Guests added through a single shared page\n- Guests on a time-limited trial\n\n[PG-010#1] (flags: merged)\nTwo-factor login and SSO > SSO setup\nTwo-factor login\nAll members must turn on two-factor login. Workspace owners can check status in Members.\nSSO is available on Business plans only.\n\n[PG-054#1] (flags: merged)\nTwo-factor sign-in requirements > Setup\nWho must enable it\nWorkspace owners and admins must turn on two-step verification before they can change workspace settings.\nUse an authenticator app or a security key.\n\n[PG-072#1]\nWorkspace owner handover > When the owner leaves\nThe departing owner must add another owner before their last day. Team Policies lists the approver who confirms the transfer in the workspace settings.\n\n[PG-104#1] (flags: truncated)\nTeam Policies offboarding checklist > Remove access\nWithin one business day of an exit, the team admin removes the person from every teamspace, revokes their Slack and Google Drive links, and moves any pages they own to a teammate. Their guest access is removed last, then"
+    }
+   ],
+   "llm_output": "Yes. According to the workspace settings, all members must turn on two-factor login.  \nSource: PG-010#1"
+  },
+  "116777d015a34d8de02fe0bc43f3740f": {
+   "complaint_id": "CMP-016",
+   "retrieved": [
+    {
+     "section_id": "PG-033#1",
+     "score": 8.1825
+    },
+    {
+     "section_id": "PG-091#1",
+     "score": 7.2802
+    },
+    {
+     "section_id": "PG-019#1",
+     "score": 4.8254
+    },
+    {
+     "section_id": "PG-063#1",
+     "score": 4.7568
+    },
+    {
+     "section_id": "PG-038#1",
+     "score": 4.5988
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "UNSET",
+   "llm_status_message": "",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: Which clause covers refunds if we downgrade from Business to Plus mid-year?\n\nSections:\n\n[PG-033#1]\nUpgrading from Plus to Business mid-cycle > How the charge is calculated\nUpgrading mid-cycle charges the price difference for the rest of the current billing period, prorated by days left. The new seat count applies from the upgrade time.\n\n[PG-091#1] (flags: merged)\nUpgrading from Plus to Business mid-term > When new seats are billed\nUpgrade steps\nOpen Settings, choose Plans, select Business, and confirm the seat count before you save.\nSeats added after the upgrade are billed from the day they are added.\n\n[PG-019#1]\nIntegrations overview: Slack, Jira and GitHub > Supported integrations\nIntegration: Slack\nPlan needed: Free\n(unlabelled):\n(unlabelled): Plus\n\nIntegration: Jira\nPlan needed: Plus\n\nIntegration: GitHub\nPlan needed: Plus\n(unlabelled): Business\nSlack, Jira and GitHub can each be connected from Settings, under Connections.\n\n[PG-063#1] (flags: merged)\nAdding seats mid-cycle > Timing\nCharge\nAdding seats mid cycle triggers an immediate charge for the remaining days, and a new invoice is issued.\nSeats removed mid cycle take effect at the next billing date.\n\n[PG-038#1]\nEducation and nonprofit discounts > Who qualifies\nAccredited schools and registered nonprofits can apply for a discount on Plus and Business. Verification takes about five working days."
+    }
+   ],
+   "llm_output": "The provided sections do not address refunds for downgrading from Business to Plus mid-year. They only cover upgrades, seat changes, and discounts.\n\nSource: none"
+  },
+  "00af0744b0d50c36803fcd1290ba9423": {
+   "complaint_id": "CMP-017",
+   "retrieved": [
+    {
+     "section_id": "PG-033#1",
+     "score": 12.5777
+    },
+    {
+     "section_id": "PG-013#1",
+     "score": 7.7771
+    },
+    {
+     "section_id": "PG-034#1",
+     "score": 7.5981000000000005
+    },
+    {
+     "section_id": "PG-003#1",
+     "score": 7.1082
+    },
+    {
+     "section_id": "PG-019#1",
+     "score": 4.8254
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "UNSET",
+   "llm_status_message": "",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: When we downgrade from Business to Plus what happens to the price difference we already paid?\n\nSections:\n\n[PG-033#1]\nUpgrading from Plus to Business mid-cycle > How the charge is calculated\nUpgrading mid-cycle charges the price difference for the rest of the current billing period, prorated by days left. The new seat count applies from the upgrade time.\n\n[PG-013#1] (flags: merged)\nCancelling a subscription > What happens to access\nHow to cancel at renewal\nOpen Billing settings and choose Cancel plan before the renewal date.\nAccess continues until the end of the paid period.\n\n[PG-034#1] (flags: under_min)\nSeat counts and invoice lines > Invoice table\nSeat: 12\nPlan: Business\nAmount: $240\n(unlabelled): Paid\n\nSeat: 3\nPlan: Plus\nAmount: $36\n\n[PG-003#1] (flags: merged)\nUpgrading or downgrading a paid plan > Downgrades\nUpgrades\nUpgrades apply immediately.\n| Change | When |\n|---|---|\n| Upgrade | Immediately |\n| Downgrade | Next renewal date |\nDowngrades take effect at the next renewal date.\n\n[PG-019#1]\nIntegrations overview: Slack, Jira and GitHub > Supported integrations\nIntegration: Slack\nPlan needed: Free\n(unlabelled):\n(unlabelled): Plus\n\nIntegration: Jira\nPlan needed: Plus\n\nIntegration: GitHub\nPlan needed: Plus\n(unlabelled): Business\nSlack, Jira and GitHub can each be connected from Settings, under Connections."
+    }
+   ],
+   "llm_output": "The provided sections do not specify what happens to the price difference already paid when downgrading from Business to Plus. The only relevant section notes that downgrades take effect at the next renewal date (PG-003#1).  \nSource: PG-003#1"
+  },
+  "d5ecacb1e8ec5dec645d252ae8be1b68": {
+   "complaint_id": "CMP-018",
+   "retrieved": [
+    {
+     "section_id": "PG-067#1",
+     "score": 10.9653
+    },
+    {
+     "section_id": "PG-070#1",
+     "score": 10.7797
+    },
+    {
+     "section_id": "PG-002#1",
+     "score": 10.5219
+    },
+    {
+     "section_id": "PG-094#1",
+     "score": 9.9169
+    },
+    {
+     "section_id": "PG-053#1",
+     "score": 9.3669
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "UNSET",
+   "llm_status_message": "",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: Are seat prices on the Plus plan different for monthly and annual billing?\n\nSections:\n\n[PG-067#1]\nAnnual plan upgrade options > What changes\nSwitching from monthly to annual is done from the billing page. The new annual invoice is issued on the day you switch, and the next monthly charge stops.\n\n[PG-070#1]\nPayment methods accepted > By plan tier\nMonthly plans accept cards. Annual Plus and Business plans also accept bank transfer and invoice payment, with invoices issued by the billing team.\n\n[PG-002#1] (flags: merged)\nRefund policy for annual plans > Monthly plans\nEligibility\nAnnual Plus and Business plans can be refunded within 30 days of purchase.\nMonthly plans are not refunded once the billing date has passed.\n\n[PG-094#1] (flags: merged)\nWhat counts as a workspace member? > Q: How is a guest different?\nQ: Who is a member?\nA member is anyone with a full seat on the workspace plan.\nA guest can only see pages they were invited to and does not use a full seat.\n\n[PG-053#1] (flags: merged)\nBilling cycle and invoice dates > Where invoices go\nHow often am I billed?\nMonthly plans bill on the same day each month. Annual plans bill once a year on the purchase date.\nPlan: Monthly\nBilling day: Purchase day\nInvoice sent to: Owner email\n\nPlan: Annual\nBilling day: Purchase day\nInvoice sent to: Owner email\n(unlabelled): Finance inbox"
+    }
+   ],
+   "llm_output": "The provided sections do not mention seat prices or any pricing differences between monthly and annual billing for the Plus plan. They cover billing cycles, payment methods, refund policies, and member definitions, but not pricing.\n\nSource: none"
+  },
+  "bd878eb19f7948d5c7d3d4c6c1164ac5": {
+   "complaint_id": "CMP-019",
+   "retrieved": [
+    {
+     "section_id": "PG-027#1",
+     "score": 25.7656
+    },
+    {
+     "section_id": "PG-094#1",
+     "score": 11.71
+    },
+    {
+     "section_id": "PG-113#1",
+     "score": 8.7687
+    },
+    {
+     "section_id": "PG-091#1",
+     "score": 6.5953
+    },
+    {
+     "section_id": "PG-005#1",
+     "score": 6.0551
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "UNSET",
+   "llm_status_message": "",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: Can members of a teamspace see pages in a private section they were not added to?\n\nSections:\n\n[PG-027#1] (flags: merged)\nWho can see a private page > Can guests see it?\nWho sees a private page?\nOnly people you invite to the page can open it.\nGuests see only the pages they were shared on.\nCan teamspace owners see it?\nOwners see a private page only after they are added as members.\n\n[PG-094#1] (flags: merged)\nWhat counts as a workspace member? > Q: How is a guest different?\nQ: Who is a member?\nA member is anyone with a full seat on the workspace plan.\nA guest can only see pages they were invited to and does not use a full seat.\n\n[PG-113#1]\nGuest access to Help Center drafts > Can guests see Help Center drafts?\nNo. Guests can only view published Help Center pages. Unpublished drafts are visible only to members of the Help Center teamspace who have edit access.\n\n[PG-091#1] (flags: merged)\nUpgrading from Plus to Business mid-term > When new seats are billed\nUpgrade steps\nOpen Settings, choose Plans, select Business, and confirm the seat count before you save.\nSeats added after the upgrade are billed from the day they are added.\n\n[PG-005#1] (flags: merged)\nInviting guests to a workspace > Limits\nGuest access\nOwner approval is needed before inviting a guest.\nGuests can only see pages shared with them.\nGuests are limited to shared pages."
+    }
+   ],
+   "llm_output": "No, only people invited to a private page can open it; teamspace members (including owners) cannot see it unless they are added as members of that page.  \nSource: PG-027#1"
+  },
+  "2cffaedddc8a4127d88a646102bf79ca": {
+   "complaint_id": "CMP-020",
+   "retrieved": [
+    {
+     "section_id": "PG-094#1",
+     "score": 10.457
+    },
+    {
+     "section_id": "PG-020#1",
+     "score": 8.5552
+    },
+    {
+     "section_id": "PG-026#1",
+     "score": 7.0845
+    },
+    {
+     "section_id": "PG-007#1",
+     "score": 5.8681
+    },
+    {
+     "section_id": "PG-028#1",
+     "score": 5.1807
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "UNSET",
+   "llm_status_message": "",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: Does the Business trial start when the workspace is created or when the first member is invited?\n\nSections:\n\n[PG-094#1] (flags: merged)\nWhat counts as a workspace member? > Q: How is a guest different?\nQ: Who is a member?\nA member is anyone with a full seat on the workspace plan.\nA guest can only see pages they were invited to and does not use a full seat.\n\n[PG-020#1] (flags: truncated;merged)\nQuick start inviting your first members > Permissions\nInvite steps\n1. Open Settings and choose Members.\n2. Click Invite and enter each person's email.\nChoose whether each new member is a guest, member or admin, and then\n\n[PG-026#1] (flags: merged)\nLinking Slack notifications to a teamspace > Permissions\nBefore you start\nOnly workspace owners can connect Slack.\nRole: Owner\nCan connect: Yes\nCan approve: Yes\n\nRole: Member\nCan connect: No\nCan approve: No\n(unlabelled): Yes\n\n[PG-007#1] (flags: truncated)\nOffboarding a departing employee > Steps\nRemove the seat from the workspace members list. Transfer page ownership to the team lead. Revoke any guest links that point to pages the employee created, and\n\n[PG-028#1] (flags: under_min)\nChanging a member's role > Steps\n1. Open Settings and choose Members.\nOnly workspace owners can change roles.\n2. Pick the member and select a new role."
+    }
+   ],
+   "llm_output": "The provided sections do not contain any information about when a Business trial starts, whether at workspace creation or when the first member is invited. The sections cover workspace members, guests, inviting members, Slack integration, offboarding, and role changes, but not trial timing.\n\nSource: none"
+  },
+  "cd486f75f2112ead8f4c3eb3b84ef297": {
+   "complaint_id": "CMP-021",
+   "retrieved": [
+    {
+     "section_id": "PG-019#1",
+     "score": 10.692
+    },
+    {
+     "section_id": "PG-110#1",
+     "score": 8.2476
+    },
+    {
+     "section_id": "PG-092#1",
+     "score": 6.0738
+    },
+    {
+     "section_id": "PG-086#1",
+     "score": 4.2886
+    },
+    {
+     "section_id": "PG-066#1",
+     "score": 3.6963
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "UNSET",
+   "llm_status_message": "",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: Does the GitHub integration link pull requests to database items automatically?\n\nSections:\n\n[PG-019#1]\nIntegrations overview: Slack, Jira and GitHub > Supported integrations\nIntegration: Slack\nPlan needed: Free\n(unlabelled):\n(unlabelled): Plus\n\nIntegration: Jira\nPlan needed: Plus\n\nIntegration: GitHub\nPlan needed: Plus\n(unlabelled): Business\nSlack, Jira and GitHub can each be connected from Settings, under Connections.\n\n[PG-110#1] (flags: merged)\nGoogle Drive integration FAQ > Can I link a Drive folder?\nWhich Drive files sync?\nDrive files appear as embeds. They do not copy into the page.\nYes, paste the folder link into any page.\n\n[PG-092#1] (flags: merged)\nConnecting GitHub to a teamspace > Choose repositories\nInstall the GitHub app\nGo to Settings, open Connections, and install the GitHub app for your organisation.\nSelect only the repositories the teamspace needs, then click Save to finish.\n\n[PG-086#1]\nSecurity review checklist for new integrations > Checklist before approval\n1. Confirm the app requests only the scopes it needs.\n2. Check the vendor's data processing terms.\n3. Record the approver in the security log.\n\n[PG-066#1] (flags: under_min)\nConnecting Google Drive embeds > Steps\nOpen the Drive file, click Share, copy the link, then paste it on a Notion page and choose Embed."
+    }
+   ],
+   "llm_output": "The provided sections do not mention whether the GitHub integration automatically links pull requests to database items. The GitHub connection steps only cover installing the app and selecting repositories [PG-092#1].\n\nSource: PG-092#1"
+  },
+  "1126cbb5e3fa40637f5f2db947f47199": {
+   "complaint_id": "CMP-022",
+   "retrieved": [
+    {
+     "section_id": "PG-038#1",
+     "score": 14.2161
+    },
+    {
+     "section_id": "PG-009#1",
+     "score": 7.4828
+    },
+    {
+     "section_id": "PG-003#1",
+     "score": 7.1082
+    },
+    {
+     "section_id": "PG-111#1",
+     "score": 5.7816
+    },
+    {
+     "section_id": "PG-096#1",
+     "score": 5.656
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "UNSET",
+   "llm_status_message": "",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: Do approved nonprofit discounts apply to invoices we already paid before the approval?\n\nSections:\n\n[PG-038#1]\nEducation and nonprofit discounts > Who qualifies\nAccredited schools and registered nonprofits can apply for a discount on Plus and Business. Verification takes about five working days.\n\n[PG-009#1] (flags: merged)\nBilling FAQ - invoices and receipts > VAT line items\nWhere invoices appear\nInvoices are under Billing, then Invoice history.\nGetting a receipt\nDownload the PDF from any paid invoice row.\nEU customers see VAT as a separate line.\n\n[PG-003#1] (flags: merged)\nUpgrading or downgrading a paid plan > Downgrades\nUpgrades\nUpgrades apply immediately.\n| Change | When |\n|---|---|\n| Upgrade | Immediately |\n| Downgrade | Next renewal date |\nDowngrades take effect at the next renewal date.\n\n[PG-111#1] (flags: truncated)\nWhy was my invoice higher this month? > Seat count changes\nInvoices are based on the number of paid seats at the start of each billing cycle. Seats added mid-cycle are charged pro-rata and the total shows the\n\n[PG-096#1] (flags: merged)\nBilling page owner handoff > Handoff steps\nBefore you start\nConfirm the new admin already has an owner account on the workspace.\nOpen Members, select the new admin, choose Make owner, then remove the old owner."
+    }
+   ],
+   "llm_output": "The provided sections do not address whether approved nonprofit discounts apply retroactively to invoices already paid before approval. Source: none"
+  },
+  "9389d199802890a1b1a9e0c41c8a3117": {
+   "complaint_id": "CMP-023",
+   "retrieved": [
+    {
+     "section_id": "PG-016#1",
+     "score": 8.5614
+    },
+    {
+     "section_id": "PG-044#1",
+     "score": 8.246
+    },
+    {
+     "section_id": "PG-023#1",
+     "score": 7.625
+    },
+    {
+     "section_id": "PG-065#1",
+     "score": 7.588
+    },
+    {
+     "section_id": "PG-017#1",
+     "score": 5.0737
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "UNSET",
+   "llm_status_message": "",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: What template should a new team use first when setting up a project tracker?\n\nSections:\n\n[PG-016#1]\nTeam sync - 2026-09-16\nPilot kickoff agreed for the new onboarding flow; owners follow up on the checklist before the next team sync on Friday.\n\n[PG-044#1] (flags: merged)\nProject kickoff for onboarding redesign > Owner and timeline\nGoals\nCut time to first login for new hires from five days to one.\nOwner is Leila Raman. Kickoff 2026-09-21, review 2026-11-02.\n\n[PG-023#1]\nDuplicating pages and templates > Duplicate a page\nOpen the page menu and choose Duplicate. The copy is placed next to the original.\nTo use a template, pick it from the Templates gallery and edit the copy.\n\n[PG-065#1] (flags: under_min)\nOnboarding checklist for new hires > Week one\nJoin the workspace, accept the team invite and set up your profile.\nAsk your manager which teamspaces you need.\n\n[PG-017#1] (flags: merged)\nAI Platform team hub > Planning\nWeekly syncs\nWeekly AI Platform sync notes are filed under this hub, newest first.\nQuarterly planning notes and the roadmap draft live in the Planning page."
+    }
+   ],
+   "llm_output": "The provided sections do not specify which template a new team should use first for a project tracker. The closest reference is PG-023#1, which only describes how to duplicate a page or pick a template from the Templates gallery without naming a specific project‑tracker template.\n\nSource: PG-023#1"
+  },
+  "2ef5ac76d2ba39ee550e5042b20ee38d": {
+   "complaint_id": "CMP-024",
+   "retrieved": [
+    {
+     "section_id": "PG-022#1",
+     "score": 11.7622
+    },
+    {
+     "section_id": "PG-014#1",
+     "score": 10.5252
+    },
+    {
+     "section_id": "PG-043#1",
+     "score": 8.657
+    },
+    {
+     "section_id": "PG-112#1",
+     "score": 7.6864
+    },
+    {
+     "section_id": "PG-061#1",
+     "score": 6.924
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "ERROR",
+   "llm_status_message": "model call failed: HTTP 429",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: How long must we keep audit logs of workspace access under the data retention policy?\n\nSections:\n\n[PG-022#1] (flags: merged)\nData incident playbook > After the report\nReporting a suspected leak\nAnyone who suspects personal data has left the workspace must tell the security team at once.\nThe security team logs the incident and decides who to inform next.\n\n[PG-014#1] (flags: under_min;merged)\nSecurity and data retention > Encryption\nData retention\nWorkspace content is kept for 30 days after deletion.\nData is encrypted in transit and at rest.\n\n[PG-043#1] (flags: merged)\nData retention for workspace exports > Who can request\nRetention periods\nExported pages are kept for 90 days, then deleted from the shared drive.\nOnly workspace owners may request an export, and each request is logged.\n\n[PG-112#1]\nData retention for deleted pages > Scope\nPages moved to Trash are kept for 30 days and can be restored by workspace owners. After that they are permanently deleted.\n\n[PG-061#1] (flags: merged)\nData retention in deleted pages > Restoring\nTrash period\nDeleted pages stay in trash for 30 days, then are removed permanently.\nOnly workspace owners can restore a page from trash before the 30 days end."
+    }
+   ],
+   "llm_output": ""
+  },
+  "e0b4254147e06ce239b59f15470672db": {
+   "complaint_id": "CMP-025",
+   "retrieved": [
+    {
+     "section_id": "PG-072#1",
+     "score": 8.0322
+    },
+    {
+     "section_id": "PG-022#1",
+     "score": 7.0263
+    },
+    {
+     "section_id": "PG-045#1",
+     "score": 6.5061
+    },
+    {
+     "section_id": "PG-104#1",
+     "score": 6.1708
+    },
+    {
+     "section_id": "PG-007#1",
+     "score": 5.059
+    }
+   ],
+   "llm_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "llm_status": "ERROR",
+   "llm_status_message": "model call failed: HTTP 429",
+   "llm_input_messages": [
+    {
+     "role": "system",
+     "content": "You answer questions about a company's Notion workspace using ONLY the sections given to you. Each section is labelled with its ID, such as [PG-003#1].\n\nRules:\n1. Cite sections only by their ID, in the form PG-003#1. Never cite clause or section numbers such as \"Section 7.3\".\n2. Only state what the given sections say. If you quote, copy the words exactly, inside double quotes.\n3. If the sections do not answer the question, say the docs don't cover it. If one section is close, name it and list it in the Source line.\n4. End with exactly one final line, and nothing after it: \"Source: <id>\" or \"Source: <id>; <id>\" listing the sections you used, or \"Source: none\" if no section supports the answer.\n\nIf sections disagree, say so instead of choosing one. If a section is marked truncated, do not complete its missing text. Keep the answer under 80 words, before the Source line."
+    },
+    {
+     "role": "user",
+     "content": "Question: Who is allowed to archive a page in the Team Policies workspace once it is published?\n\nSections:\n\n[PG-072#1]\nWorkspace owner handover > When the owner leaves\nThe departing owner must add another owner before their last day. Team Policies lists the approver who confirms the transfer in the workspace settings.\n\n[PG-022#1] (flags: merged)\nData incident playbook > After the report\nReporting a suspected leak\nAnyone who suspects personal data has left the workspace must tell the security team at once.\nThe security team logs the incident and decides who to inform next.\n\n[PG-045#1]\nPassword manager rules\nOnly the approved password manager may store shared vault entries. Personal browser password sync is not allowed for work accounts.\nStore each shared login in a team vault with a named owner.\n\n[PG-104#1] (flags: truncated)\nTeam Policies offboarding checklist > Remove access\nWithin one business day of an exit, the team admin removes the person from every teamspace, revokes their Slack and Google Drive links, and moves any pages they own to a teammate. Their guest access is removed last, then\n\n[PG-007#1] (flags: truncated)\nOffboarding a departing employee > Steps\nRemove the seat from the workspace members list. Transfer page ownership to the team lead. Revoke any guest links that point to pages the employee created, and"
+    }
+   ],
+   "llm_output": ""
+  }
+ }
+}
