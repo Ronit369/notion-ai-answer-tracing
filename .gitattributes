@@ -1,2 +1,3 @@
-# Keep original inputs byte-identical on every OS so data/original.sha256 verifies.
+# Keep inputs and generated outputs byte-identical on every OS so verify.py passes in any clone.
 data/original/** -text
+output/** -text
