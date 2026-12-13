@@ -1,0 +1,268 @@
+{
+  "_about": "Analyst judgments for each complaint, traced against output/sections.csv (the cleaned sections, not the raw export). scripts/trace_complaints.py checks every quote is verbatim in its section, every absent_term has zero matches in all sections, and every grounded_answer ends with a valid Source line.",
+  "CMP-001": {
+    "ai_verdict": "contradicted", "customer_verdict": "partly_supported", "root_cause": "contradicts_docs",
+    "flags": ["duplicate_pages_agree"],
+    "evidence": [
+      {"section_id": "PG-002#1", "quote": "Annual Plus and Business plans can be refunded within 30 days of purchase."},
+      {"section_id": "PG-099#1", "quote": "Annual Plus and Business plans can be refunded within 30 days of purchase."},
+      {"section_id": "PG-001#1", "quote": "Annual plans can be refunded within 30 days of purchase."}
+    ],
+    "absent_terms": ["refunded within 60", "full refund"],
+    "note": "All refund pages say 30 days; no page ties a refund to 60 days (the only '60 days' is PG-068's expense-receipt deadline). The customer is right about 30 days, but the pages say 30 days of purchase, not after renewal; no page addresses renewals specifically.",
+    "grounded_answer": "Annual Plus and Business plans can be refunded within 30 days of purchase. The pages do not say whether a renewal counts as a purchase.\nSource: PG-002#1; PG-099#1"
+  },
+  "CMP-002": {
+    "ai_verdict": "unsupported", "customer_verdict": "unsupported", "root_cause": "no_source_in_docs",
+    "flags": ["expected_page_lacks_answer", "customer_claim_not_in_export"],
+    "evidence": [
+      {"section_id": "PG-097#1", "quote": "Pick the channels that should receive page updates, then choose which teamspace events to post."}
+    ],
+    "absent_terms": ["mention", "connected database"],
+    "note": "No page lists which Slack events are supported. PG-097 says page updates are posted and events are configurable, which is at odds with the answer's 'only new pages' but does not confirm comment notifications either.",
+    "grounded_answer": "The Slack page says you pick channels that receive page updates and choose which teamspace events to post. It does not list comment notifications.\nSource: PG-097#1"
+  },
+  "CMP-003": {
+    "ai_verdict": "unsupported", "customer_verdict": "unsupported", "root_cause": "no_source_in_docs",
+    "flags": ["expected_page_lacks_answer", "customer_claim_not_in_export"],
+    "evidence": [
+      {"section_id": "PG-105#1", "quote": "Any third-party app must support SSO through the workspace identity provider."}
+    ],
+    "absent_terms": ["rotat", "token", "12 months"],
+    "note": "No page mentions token rotation at all, so neither 12 months nor 90 days can be confirmed. Which meeting-notes page the agent cited is not recorded in the complaint.",
+    "grounded_answer": "The security review page covers SSO and admin approval for new integrations. No page sets a token rotation period.\nSource: PG-105#1"
+  },
+  "CMP-004": {
+    "ai_verdict": "contradicted", "customer_verdict": "not_disputed", "root_cause": "contradicts_docs",
+    "flags": ["expected_page_lacks_answer"],
+    "evidence": [
+      {"section_id": "PG-094#1", "quote": "A guest can only see pages they were invited to and does not use a full seat."},
+      {"section_id": "PG-078#1", "quote": "No, guests are billed separately from full members."},
+      {"section_id": "PG-056#1", "quote": "Business plans include unlimited guest seats."}
+    ],
+    "absent_terms": [],
+    "note": "Two pages say a guest is not a full seat. The expected page PG-056 gives guest seat limits but does not address billing.",
+    "grounded_answer": "No. A guest does not use a full seat, and guests are billed separately from full members. Business plans include unlimited guest seats.\nSource: PG-094#1; PG-078#1; PG-056#1"
+  },
+  "CMP-005": {
+    "ai_verdict": "unsupported", "customer_verdict": "unsupported", "root_cause": "no_source_in_docs",
+    "flags": ["expected_page_lacks_answer", "broken_table_source"],
+    "evidence": [
+      {"section_id": "PG-050#1", "quote": "Teamspace admins can invite and remove members and change page permissions."},
+      {"section_id": "PG-101#1", "quote": "Role: Guest"}
+    ],
+    "absent_terms": ["edit access can change"],
+    "note": "PG-101 is a broken table (converted) listing view/edit rights per role, not who can change guest permissions. PG-050 says teamspace admins can change page permissions; neither 'any member with edit access' nor 'only owners' is stated.",
+    "grounded_answer": "Teamspace admins can change page permissions. The pages do not say whether other roles can.\nSource: PG-050#1"
+  },
+  "CMP-006": {
+    "ai_verdict": "partly_supported", "customer_verdict": "partly_supported", "root_cause": "contradicts_docs",
+    "flags": ["expected_page_lacks_answer", "truncated_source"],
+    "evidence": [
+      {"section_id": "PG-013#1", "quote": "Access continues until the end of the paid period."},
+      {"section_id": "PG-002#1", "quote": "Annual Plus and Business plans can be refunded within 30 days of purchase."},
+      {"section_id": "PG-002#1", "quote": "Monthly plans are not refunded once the billing date has passed."}
+    ],
+    "absent_terms": ["unused months"],
+    "note": "The answer's 'access stays active' half is supported. 'Does not return any money' is right for monthly plans but wrong for annual Plus within 30 days of purchase. The expected page PG-013 has no refund rule; it lives on PG-002. The customer's 30-day window is supported; 'unused months' is not stated. PG-037 (cancelling Business) is truncated.",
+    "grounded_answer": "Access continues until the end of the paid period. Annual Plus plans can be refunded within 30 days of purchase; monthly plans are not refunded once the billing date has passed.\nSource: PG-013#1; PG-002#1"
+  },
+  "CMP-007": {
+    "ai_verdict": "contradicted", "customer_verdict": "partly_supported", "root_cause": "contradicts_docs",
+    "flags": ["truncated_source", "near_duplicate_pages"],
+    "evidence": [
+      {"section_id": "PG-031#1", "quote": "Export your Confluence space as HTML and zip the files."},
+      {"section_id": "PG-062#1", "quote": "Upload the export file in the teamspace import menu and check the page count afterwards."}
+    ],
+    "absent_terms": ["CSV export"],
+    "note": "Both Confluence pages describe an HTML (or XML) export uploaded through the teamspace import menu; neither mentions CSV. 'Any teamspace' is not stated. PG-031 is truncated.",
+    "grounded_answer": "Export your Confluence space as HTML and zip the files, then upload the export file in the teamspace import menu and check the page count afterwards.\nSource: PG-031#1; PG-062#1"
+  },
+  "CMP-008": {
+    "ai_verdict": "unsupported", "customer_verdict": "unsupported", "root_cause": "no_source_in_docs",
+    "flags": ["customer_claim_not_in_export"],
+    "evidence": [
+      {"section_id": "PG-065#1", "quote": "Join the workspace, accept the team invite and set up your profile."}
+    ],
+    "absent_terms": ["contractor", "10-day", "5-day", "security training"],
+    "note": "There is no contractor onboarding page in the export. The new-hire checklist has no day count or security training.",
+    "grounded_answer": "The new-hire checklist for week one says to join the workspace, accept the team invite and set up your profile. No page covers contractors separately.\nSource: PG-065#1"
+  },
+  "CMP-009": {
+    "ai_verdict": "contradicted", "customer_verdict": "partly_supported", "root_cause": "contradicts_docs",
+    "flags": [],
+    "evidence": [
+      {"section_id": "PG-067#1", "quote": "The new annual invoice is issued on the day you switch, and the next monthly charge stops."}
+    ],
+    "absent_terms": ["unused monthly"],
+    "note": "The switch is immediate, not at renewal. Whether unused monthly time is credited is not stated.",
+    "grounded_answer": "The new annual invoice is issued on the day you switch, and the next monthly charge stops. The page does not say whether unused monthly time is credited.\nSource: PG-067#1"
+  },
+  "CMP-010": {
+    "ai_verdict": "partly_supported", "customer_verdict": "unsupported", "root_cause": "conflicting_pages",
+    "flags": ["conflicting_pages", "near_duplicate_pages"],
+    "evidence": [
+      {"section_id": "PG-120#1", "quote": "Open Settings, choose Connections, pick Google Drive and sign in with the workspace owner account."},
+      {"section_id": "PG-082#1", "quote": "Only teamspace admins can connect Drive."}
+    ],
+    "absent_terms": ["Add connection", "own account"],
+    "note": "Settings > Connections is supported; 'Add connection' is not. Who may connect conflicts across pages: PG-120 uses the workspace owner account, PG-082 says teamspace admins only. Nothing supports 'any member for their own account'.",
+    "grounded_answer": "Open Settings, choose Connections, pick Google Drive and sign in with the workspace owner account. Another page says only teamspace admins can connect Drive, so the pages disagree on who may do it.\nSource: PG-120#1; PG-082#1"
+  },
+  "CMP-011": {
+    "ai_verdict": "unsupported", "customer_verdict": "not_disputed", "root_cause": "no_source_in_docs",
+    "flags": ["expected_page_lacks_answer", "truncated_source"],
+    "evidence": [
+      {"section_id": "PG-099#1", "quote": "Annual Plus and Business plans can be refunded within 30 days of purchase."}
+    ],
+    "absent_terms": ["14 days", "14-day"],
+    "note": "No page covers refunds for the Notion AI add-on; the 14-day window appears nowhere. The Notion AI settings page (PG-073) is truncated.",
+    "grounded_answer": "The refund page covers annual Plus and Business plans, which can be refunded within 30 days of purchase. No page covers refunds for the Notion AI add-on.\nSource: PG-099#1"
+  },
+  "CMP-012": {
+    "ai_verdict": "unsupported", "customer_verdict": "unsupported", "root_cause": "no_source_in_docs",
+    "flags": ["expected_page_lacks_answer", "customer_claim_not_in_export"],
+    "evidence": [
+      {"section_id": "PG-005#1", "quote": "Owner approval is needed before inviting a guest."},
+      {"section_id": "PG-041#1", "quote": "Each teamspace has a named owner who signs off the guest list every quarter."}
+    ],
+    "absent_terms": ["agency", "14 days", "30 days without"],
+    "note": "No page covers external agency edit access or a time cap. If an agency counts as a guest, PG-005 requires owner approval, which conflicts in substance with 'any team lead'. That mapping is an inference, so the verdict stays unsupported.",
+    "grounded_answer": "Owner approval is needed before inviting a guest, and each teamspace owner signs off the guest list every quarter. No page sets a time limit for external edit access.\nSource: PG-005#1; PG-041#1"
+  },
+  "CMP-013": {
+    "ai_verdict": "unsupported", "customer_verdict": "unsupported", "root_cause": "no_source_in_docs",
+    "flags": ["expected_page_lacks_answer", "customer_claim_not_in_export"],
+    "evidence": [
+      {"section_id": "PG-009#1", "quote": "EU customers see VAT as a separate line."}
+    ],
+    "absent_terms": ["currency", "local currency", "regardless of billing address"],
+    "note": "No page states invoice currency. USD appears only on the equipment allowance pages (PG-047, PG-068).",
+    "grounded_answer": "The invoices page says EU customers see VAT as a separate line. No page states which currency invoices are issued in.\nSource: PG-009#1"
+  },
+  "CMP-014": {
+    "ai_verdict": "contradicted", "customer_verdict": "partly_supported", "root_cause": "contradicts_docs",
+    "flags": [],
+    "evidence": [
+      {"section_id": "PG-083#1", "quote": "Yes. Invites entered on the welcome screen are sent as soon as you finish setup."}
+    ],
+    "absent_terms": ["first page", "before any page"],
+    "note": "Invites can be entered during setup; nothing requires a published page first. 'Before any page exists' is not stated.",
+    "grounded_answer": "Yes. Invites entered on the welcome screen are sent as soon as you finish setup.\nSource: PG-083#1"
+  },
+  "CMP-015": {
+    "ai_verdict": "contradicted", "customer_verdict": "supported", "root_cause": "contradicts_docs",
+    "flags": ["near_duplicate_pages"],
+    "evidence": [
+      {"section_id": "PG-010#1", "quote": "All members must turn on two-factor login."},
+      {"section_id": "PG-054#1", "quote": "Workspace owners and admins must turn on two-step verification before they can change workspace settings."}
+    ],
+    "absent_terms": ["optional", "device"],
+    "note": "PG-010 makes it mandatory for all members, with no device exception on any page. PG-054 states a narrower rule for owners and admins and PG-093 lists exceptions for guests; either may have misled the agent (PG-093 ranks first for this question).",
+    "grounded_answer": "Yes. All members must turn on two-factor login.\nSource: PG-010#1"
+  },
+  "CMP-016": {
+    "ai_verdict": "unsupported", "customer_verdict": "supported", "root_cause": "invented_citation",
+    "flags": ["no_expected_page"],
+    "evidence": [
+      {"section_id": "PG-003#1", "quote": "Downgrades take effect at the next renewal date."}
+    ],
+    "absent_terms": ["Section 7", "7.3", "Billing Terms", "90 days of"],
+    "note": "Section 7.3 and 'Billing Terms' exist on no page; the complaint has no expected page. No page describes a refund on downgrade.",
+    "grounded_answer": "Downgrades take effect at the next renewal date. No page describes a refund for downgrading.\nSource: PG-003#1"
+  },
+  "CMP-017": {
+    "ai_verdict": "contradicted", "customer_verdict": "not_disputed", "root_cause": "contradicts_docs",
+    "flags": [],
+    "evidence": [
+      {"section_id": "PG-003#1", "quote": "Downgrades take effect at the next renewal date."},
+      {"section_id": "PG-085#1", "quote": "Credits appear on the next invoice as a line item. They are not paid out to a card."}
+    ],
+    "absent_terms": ["5 to 7", "business days", "original card"],
+    "note": "Downgrades apply at the next renewal, and PG-085 (seat removal on Business) says credits go on the next invoice, not to a card. The colleague's version matches the pages.",
+    "grounded_answer": "Downgrades take effect at the next renewal date. Credits appear on the next invoice as a line item. They are not paid out to a card.\nSource: PG-003#1; PG-085#1"
+  },
+  "CMP-018": {
+    "ai_verdict": "unsupported", "customer_verdict": "unsupported", "root_cause": "no_source_in_docs",
+    "flags": ["expected_page_lacks_answer", "broken_table_source", "customer_claim_not_in_export"],
+    "evidence": [
+      {"section_id": "PG-114#1", "quote": "Plan: Plus"}
+    ],
+    "absent_terms": ["per seat", "12 USD", "10 USD"],
+    "note": "No page lists seat prices. The expected page PG-114 is a converted broken table of admin and seat limits, not prices.",
+    "grounded_answer": "No page lists Plus seat prices for monthly or annual billing.\nSource: none"
+  },
+  "CMP-019": {
+    "ai_verdict": "contradicted", "customer_verdict": "partly_supported", "root_cause": "contradicts_docs",
+    "flags": [],
+    "evidence": [
+      {"section_id": "PG-027#1", "quote": "Only people you invite to the page can open it."},
+      {"section_id": "PG-069#1", "quote": "Anyone with the link can view the page without signing in."}
+    ],
+    "absent_terms": ["page link"],
+    "note": "PG-027 limits private pages to invited people. 'Even with the link' is not stated. PG-069 (public 'Share to web' pages) says anyone with the link can view, which is a plausible source of the agent's mix-up.",
+    "grounded_answer": "No. Only people you invite to the page can open it.\nSource: PG-027#1"
+  },
+  "CMP-020": {
+    "ai_verdict": "unsupported", "customer_verdict": "unsupported", "root_cause": "no_source_in_docs",
+    "flags": ["expected_page_lacks_answer", "customer_claim_not_in_export"],
+    "evidence": [
+      {"section_id": "PG-108#1", "quote": "Open billing settings, choose the new plan and confirm. The change applies at once."}
+    ],
+    "absent_terms": ["14-day", "Business trial"],
+    "note": "No page describes a Business trial. The expected page PG-108 covers plan changes; 'trial' appears only for guests on PG-093.",
+    "grounded_answer": "No page describes when a Business trial starts. Plan changes made in billing settings apply at once.\nSource: PG-108#1"
+  },
+  "CMP-021": {
+    "ai_verdict": "unsupported", "customer_verdict": "unsupported", "root_cause": "no_source_in_docs",
+    "flags": ["expected_page_lacks_answer", "customer_claim_not_in_export"],
+    "evidence": [
+      {"section_id": "PG-092#1", "quote": "Go to Settings, open Connections, and install the GitHub app for your organisation."}
+    ],
+    "absent_terms": ["pull request", "commit"],
+    "note": "The GitHub page covers installing the app and choosing repositories only.",
+    "grounded_answer": "The GitHub page covers installing the app and choosing repositories. It does not say how pull requests or commits are linked.\nSource: PG-092#1"
+  },
+  "CMP-022": {
+    "ai_verdict": "unsupported", "customer_verdict": "unsupported", "root_cause": "no_source_in_docs",
+    "flags": ["expected_page_lacks_answer", "customer_claim_not_in_export"],
+    "evidence": [
+      {"section_id": "PG-038#1", "quote": "Accredited schools and registered nonprofits can apply for a discount on Plus and Business."}
+    ],
+    "absent_terms": ["already paid", "past invoices", "future invoices"],
+    "note": "The discount page covers eligibility and verification time only.",
+    "grounded_answer": "Registered nonprofits can apply for a discount on Plus and Business. No page says whether it applies to invoices paid before approval.\nSource: PG-038#1"
+  },
+  "CMP-023": {
+    "ai_verdict": "unsupported", "customer_verdict": "not_disputed", "root_cause": "no_source_in_docs",
+    "flags": ["expected_page_lacks_answer"],
+    "evidence": [
+      {"section_id": "PG-023#1", "quote": "To use a template, pick it from the Templates gallery and edit the copy."}
+    ],
+    "absent_terms": ["Projects and Tasks", "linked database"],
+    "note": "No page names a recommended template or mentions linked databases.",
+    "grounded_answer": "To use a template, pick it from the Templates gallery and edit the copy. No page recommends a specific template.\nSource: PG-023#1"
+  },
+  "CMP-024": {
+    "ai_verdict": "unsupported", "customer_verdict": "unsupported", "root_cause": "no_source_in_docs",
+    "flags": ["expected_page_lacks_answer", "customer_claim_not_in_export"],
+    "evidence": [
+      {"section_id": "PG-043#1", "quote": "Exported pages are kept for 90 days, then deleted from the shared drive."},
+      {"section_id": "PG-074#1", "quote": "Choose Audit log, set the date range, then click Export."},
+      {"section_id": "PG-061#1", "quote": "Deleted pages stay in trash for 30 days, then are removed permanently."}
+    ],
+    "absent_terms": ["12 months"],
+    "note": "No page sets an audit log retention period. The answer's 30 days matches the trash retention period (PG-061 and others), a likely mix-up; the expected page PG-043 covers exports (90 days).",
+    "grounded_answer": "No page sets a retention period for audit logs. Audit logs can be exported from Admin settings, and exported pages are kept for 90 days.\nSource: PG-074#1; PG-043#1"
+  },
+  "CMP-025": {
+    "ai_verdict": "unsupported", "customer_verdict": "unsupported", "root_cause": "no_source_in_docs",
+    "flags": ["expected_page_lacks_answer", "customer_claim_not_in_export"],
+    "evidence": [
+      {"section_id": "PG-076#1", "quote": "Only the owner can change billing and delete the workspace."}
+    ],
+    "absent_terms": ["archive", "policy owner"],
+    "note": "No page mentions archiving pages. The expected page PG-076 covers workspace owner permissions and transfer.",
+    "grounded_answer": "No page says who can archive a published page. The workspace owner is the only one who can change billing and delete the workspace.\nSource: PG-076#1"
+  }
+}
