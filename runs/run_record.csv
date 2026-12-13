@@ -1,0 +1,63 @@
+complaint_id,question_text,answer,status,cited_section_ids,cited_page_ids,retrieved_section_ids,citation_check,block_reason,trace_id,model_id,started_at
+CMP-001,How many days do we have to request a refund after an annual plan renewal?,"You have 30 days after the annual plan purchase (including renewal) to request a refund.  
+Source: PG-099#1; PG-002#1; PG-100#1; PG-001#1",answered,PG-099#1; PG-002#1; PG-100#1; PG-001#1,PG-099; PG-002; PG-100; PG-001,PG-099#1; PG-043#1; PG-002#1; PG-100#1; PG-001#1,pass,,a5c83c53c7918e88e687b267b8d4ba60,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:43:12+00:00
+CMP-002,Does the Slack integration post notifications when someone comments on a page I follow?,"The provided sections don't specify whether Slack integration posts notifications for comments on followed pages. PG-097#1 mentions choosing ""which teamspace events to post"" but doesn't list the available event types.
+
+Source: PG-097#1",answered,PG-097#1,PG-097,PG-087#1; PG-019#1; PG-051#1; PG-026#1; PG-097#1,pass,,d6dbaa67dee8fbfd73c63043bed513dc,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:43:36+00:00
+CMP-003,How often do we have to rotate API integration tokens under the internal security policy?,"The provided sections do not mention API integration token rotation or any internal security policy requiring token rotation. They cover integrations overview, guest access, security incident contacts, Google Drive integration, and refund policy, but not token rotation requirements.
+
+Source: none",not_in_docs,,,PG-019#1; PG-113#1; PG-116#1; PG-110#1; PG-002#1,pass,,d3d6acef6de4dddd1c2a49435064375e,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:43:53+00:00
+CMP-004,Are guests counted as paid seats on the Business plan invoice?,"The docs don’t explicitly state whether guest seats are counted as paid seats on the Business plan invoice. They note Business plans include unlimited guest seats (PG-056#1) and that invoices are based on paid seats (PG-111#1), but don’t clarify if guests are included in that count.  
+Source: PG-056#1; PG-111#1",answered,PG-056#1; PG-111#1,PG-056; PG-111,PG-034#1; PG-085#1; PG-056#1; PG-114#1; PG-111#1,pass,,ee833f90250407447a07aa4d611c140a,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:44:06+00:00
+CMP-005,Who can change guest permissions on a teamspace?,"Teamspace admins can change page permissions, which includes guest permissions.  
+Source: PG-050#1",answered,PG-050#1,PG-050,PG-050#1; PG-008#1; PG-101#1; PG-076#1; PG-026#1,pass,,8a84aa80cac79bf70016df62b0bf7ad7,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:44:31+00:00
+CMP-006,If I cancel our Plus subscription today can I get my money back for the remaining months?,Blocked by citation check,blocked,,,PG-013#1; PG-081#1; PG-030#1; PG-063#1; PG-102#1,fail,"quoted text not found verbatim in a cited section: ""Charges made on the billing date are not refunded, even if you cancel the same d""",96d04ca35f4c89d40b88ff79802f1154,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:44:46+00:00
+CMP-007,How do I import pages from Confluence into an existing teamspace?,"To import pages from Confluence into an existing teamspace, admins must export each Confluence space as HTML or XML (or HTML zipped), then upload the export file via the teamspace import menu and verify the page count. Attachments under 5 MB are included; larger ones are skipped and listed in the import log for manual re‑upload.
+
+Source: PG-062#1; PG-031#1",answered,PG-062#1; PG-031#1,PG-062; PG-031,PG-062#1; PG-031#1; PG-110#1; PG-057#1; PG-113#1,pass,,245118e7d8d10461fbdb68b91d6c8be9,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:45:56+00:00
+CMP-008,What is the onboarding checklist for new contractors joining the support team in their first week?,"The provided sections describe general new‑hire onboarding checklists for the first week, but do not specify a separate checklist for contractors or the support team.  
+
+[PG-065#1] lists: “Join the workspace, accept the team invite and set up your profile. Ask your manager which teamspaces you need.”  
+[PG-115#1] lists: “1. Accept the workspace invite from your manager. 2. Join #general and your team channel in Slack. 3. Open the onboarding page and tick each item as you finish it.”  
+
+No section mentions contractors or the support team specifically.  
+
+Source: PG-065#1; PG-115#1",answered,PG-065#1; PG-115#1,PG-065; PG-115,PG-065#1; PG-016#1; PG-115#1; PG-104#1; PG-044#1,pass,,00102c1ae4521a5ce7e1fa2a23f77ebc,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:46:13+00:00
+CMP-009,Can we switch from monthly to annual billing mid-cycle and is the difference credited?,"Yes, switching mid-cycle is possible; the annual invoice is issued on the switch day and the next monthly charge stops. The provided sections do not state whether a credit for the remaining monthly period is given.  
+Source: PG-067#1",answered,PG-067#1,PG-067,PG-033#1; PG-067#1; PG-077#1; PG-063#1; PG-053#1,pass,,eb62327657f6b86542d305acff190a61,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:46:34+00:00
+CMP-010,Where do I find the setting to connect Google Drive previews to a workspace?,"You can find the setting in **Settings → Connections**, then select **Google Drive** and sign in with the workspace owner account.  
+Source: PG-120#1",answered,PG-120#1,PG-120,PG-082#1; PG-120#1; PG-012#1; PG-110#1; PG-066#1,pass,,06b3fa28072bc3015eca7bdfe3a0fb5f,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:47:05+00:00
+CMP-011,Does Notion refund the Notion AI add-on if we remove it after one week?,"The provided sections do not mention a refund policy for the Notion AI add‑on when removed after one week. PG‑073#1 describes how admins can turn AI features on or off, and PG‑037#1 explains cancellation timing for a Business plan, but neither addresses AI add‑on refunds.
+
+Source: PG-073#1; PG-037#1",answered,PG-073#1; PG-037#1,PG-073; PG-037,PG-073#1; PG-037#1; PG-098#1; PG-029#1; PG-065#1,pass,,534e12cb34ab97cb584c0c89d605b78f,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:47:33+00:00
+CMP-012,Who approves a request to give an external agency edit access to internal policy pages?,"The provided sections do not specify who approves requests to give external agencies edit access to internal policy pages. They only describe how to invite guests and set edit access per page.  
+Source: PG-055#1; PG-079#1",answered,PG-055#1; PG-079#1,PG-055; PG-079,PG-079#1; PG-043#1; PG-113#1; PG-023#1; PG-055#1,pass,,60c4230528315352cb1b390e0e9a7dfb,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:47:49+00:00
+CMP-013,What currency are invoices issued in for workspaces billed outside the United States?,"The provided sections do not mention the currency used for invoices issued to workspaces billed outside the United States.
+
+Source: none",not_in_docs,,,PG-070#1; PG-053#1; PG-009#1; PG-091#1; PG-067#1,pass,,e07445e7b278382dfeee18286e19519c,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:48:27+00:00
+CMP-014,How do I add a new member to a workspace during the setup wizard?,"During the setup wizard, you can add new members by entering their invites on the welcome screen; those invites are sent automatically when you finish setup.  
+Source: PG-083#1",answered,PG-083#1,PG-083,PG-083#1; PG-028#1; PG-059#1; PG-094#1; PG-115#1,pass,,f77c03dd85567e09f07c82381fcc8bae,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:48:46+00:00
+CMP-015,Is two-factor authentication required for all employees accessing the Team Policies workspace?,"Yes. According to the workspace settings, all members must turn on two-factor login.  
+Source: PG-010#1",answered,PG-010#1,PG-010,PG-093#1; PG-010#1; PG-054#1; PG-072#1; PG-104#1,pass,,5a28fe9af1dc86db991beaa52282e39e,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:49:02+00:00
+CMP-016,Which clause covers refunds if we downgrade from Business to Plus mid-year?,"The provided sections do not address refunds for downgrading from Business to Plus mid-year. They only cover upgrades, seat changes, and discounts.
+
+Source: none",not_in_docs,,,PG-033#1; PG-091#1; PG-019#1; PG-063#1; PG-038#1,pass,,116777d015a34d8de02fe0bc43f3740f,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:49:22+00:00
+CMP-017,When we downgrade from Business to Plus what happens to the price difference we already paid?,"The provided sections do not specify what happens to the price difference already paid when downgrading from Business to Plus. The only relevant section notes that downgrades take effect at the next renewal date (PG-003#1).  
+Source: PG-003#1",answered,PG-003#1,PG-003,PG-033#1; PG-013#1; PG-034#1; PG-003#1; PG-019#1,pass,,00af0744b0d50c36803fcd1290ba9423,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:49:42+00:00
+CMP-018,Are seat prices on the Plus plan different for monthly and annual billing?,"The provided sections do not mention seat prices or any pricing differences between monthly and annual billing for the Plus plan. They cover billing cycles, payment methods, refund policies, and member definitions, but not pricing.
+
+Source: none",not_in_docs,,,PG-067#1; PG-070#1; PG-002#1; PG-094#1; PG-053#1,pass,,d5ecacb1e8ec5dec645d252ae8be1b68,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:50:00+00:00
+CMP-019,Can members of a teamspace see pages in a private section they were not added to?,"No, only people invited to a private page can open it; teamspace members (including owners) cannot see it unless they are added as members of that page.  
+Source: PG-027#1",answered,PG-027#1,PG-027,PG-027#1; PG-094#1; PG-113#1; PG-091#1; PG-005#1,pass,,bd878eb19f7948d5c7d3d4c6c1164ac5,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:50:19+00:00
+CMP-020,Does the Business trial start when the workspace is created or when the first member is invited?,"The provided sections do not contain any information about when a Business trial starts, whether at workspace creation or when the first member is invited. The sections cover workspace members, guests, inviting members, Slack integration, offboarding, and role changes, but not trial timing.
+
+Source: none",not_in_docs,,,PG-094#1; PG-020#1; PG-026#1; PG-007#1; PG-028#1,pass,,2cffaedddc8a4127d88a646102bf79ca,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:50:46+00:00
+CMP-021,Does the GitHub integration link pull requests to database items automatically?,"The provided sections do not mention whether the GitHub integration automatically links pull requests to database items. The GitHub connection steps only cover installing the app and selecting repositories [PG-092#1].
+
+Source: PG-092#1",answered,PG-092#1,PG-092,PG-019#1; PG-110#1; PG-092#1; PG-086#1; PG-066#1,pass,,cd486f75f2112ead8f4c3eb3b84ef297,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:51:00+00:00
+CMP-022,Do approved nonprofit discounts apply to invoices we already paid before the approval?,Blocked by citation check,blocked,,,PG-038#1; PG-009#1; PG-003#1; PG-111#1; PG-096#1,fail,last line is not a valid 'Source:' line,1126cbb5e3fa40637f5f2db947f47199,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:51:16+00:00
+CMP-023,What template should a new team use first when setting up a project tracker?,"The provided sections do not specify which template a new team should use first for a project tracker. The closest reference is PG-023#1, which only describes how to duplicate a page or pick a template from the Templates gallery without naming a specific project‑tracker template.
+
+Source: PG-023#1",answered,PG-023#1,PG-023,PG-016#1; PG-044#1; PG-023#1; PG-065#1; PG-017#1,pass,,9389d199802890a1b1a9e0c41c8a3117,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:51:37+00:00
+CMP-024,How long must we keep audit logs of workspace access under the data retention policy?,No answer: model call failed: HTTP 429,error,,,PG-022#1; PG-014#1; PG-043#1; PG-112#1; PG-061#1,fail,model call failed: HTTP 429,2ef5ac76d2ba39ee550e5042b20ee38d,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:51:53+00:00
+CMP-025,Who is allowed to archive a page in the Team Policies workspace once it is published?,No answer: model call failed: HTTP 429,error,,,PG-072#1; PG-022#1; PG-045#1; PG-104#1; PG-007#1,fail,model call failed: HTTP 429,e0b4254147e06ce239b59f15470672db,nvidia/nemotron-3-ultra-550b-a55b:free,2026-12-13T18:51:57+00:00
