@@ -11,6 +11,7 @@ as PROMPT_VERSION: a section may be cited only if it answers the question.
 import csv
 import json
 import os
+import re
 import sys
 import threading
 import time
@@ -33,7 +34,7 @@ PHOENIX_URL = base.PHOENIX_URL
 PROJECT = base.PROJECT
 MODEL_ID = base.MODEL_ID
 TOP_K = base.TOP_K
-PROMPT_VERSION = "chat-v1"
+PROMPT_VERSION = "chat-v2"
 NOT_FOUND = "not found in any page"
 MODEL_ERROR = "Error: the model call failed"
 SECONDS_BETWEEN_CALLS = base.SECONDS_BETWEEN_CALLS
@@ -46,10 +47,26 @@ KEY_ENV = os.environ.get("CHAT_KEY_ENV", "OPENROUTER_API_KEY")
 OLD_RULE_3 = ("3. If the sections do not answer the question, say the docs don't cover it. "
               "If one section is close, name it and list it in the Source line.")
 NEW_RULE_3 = ("3. Cite a section only if it answers the question. If no section answers it, say the docs "
-              "don't cover it, name no section, and end with \"Source: none\".")
+              "don't cover it, name no section, and put \"Source: none\" alone on its own last line, "
+              "not at the end of a sentence.")
 if OLD_RULE_3 not in base.SYSTEM_PROMPT:
     raise SystemExit("run_agent.SYSTEM_PROMPT changed; update chat_agent.py rule 3")
 SYSTEM_PROMPT = base.SYSTEM_PROMPT.replace(OLD_RULE_3, NEW_RULE_3)
+
+# chat-v1 run: 6 of 7 not-found answers ended "...don't cover it. Source: none" on the
+# same line, so the citation check blocked a correct reply. Only that exact case is
+# moved to its own line; a Source line that names sections is never touched, and the
+# citation check itself is unchanged.
+_INLINE_NONE = re.compile(r"^(.*\S)[ \t]+(Source: none)[ \t]*$", re.S)
+
+
+def place_source_none(raw):
+    """Return (text, moved): put a trailing inline 'Source: none' on its own last line."""
+    lines = raw.strip().split("\n")
+    m = _INLINE_NONE.match(lines[-1])
+    if not m or "Source:" in m.group(1):
+        return raw, False
+    return "\n".join(lines[:-1] + [m.group(1), m.group(2)]), True
 
 _lock = threading.Lock()
 _state = {"tracer": None, "provider": None, "bm25": None, "pages": None, "sections": None,
@@ -189,7 +206,10 @@ def _answer(q, source):
             if error:
                 ls.set_status(Status(StatusCode.ERROR, error))
 
-        cited, reason = [], ""
+        cited, reason, moved = [], "", False
+        if raw:
+            raw, moved = place_source_none(raw)
+        root.set_attribute("source_none_moved", moved)
         if error:
             status, reply, reason = "error", MODEL_ERROR, error
         elif not raw:

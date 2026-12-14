@@ -44,6 +44,14 @@ acceptance run, so the reviewer sees exactly what was tested.
   only if it answers the question; otherwise end with `Source: none`. All other
   citation rules stay, including no clause or section numbers and no
   "Section 7.3"-style references.
+- **Where `Source: none` goes (chat-v2).** The first acceptance run showed
+  the model writing `... the docs don't cover it. Source: none` on one line, so
+  the citation check blocked correct not-found replies and the AQ-00 trace
+  showed a red Error. Rule 3 now says to put `Source: none` alone on its own
+  last line. In code, only that exact trailing `Source: none` is moved to its
+  own line before the check; a Source line naming sections is never moved, the
+  check is unchanged, the model's own text stays in the model span, and the
+  root span records `source_none_moved`.
 
 ### What the reply is, by outcome
 
